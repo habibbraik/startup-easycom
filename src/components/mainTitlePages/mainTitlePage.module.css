@@ -1,0 +1,28 @@
+.mainTitlePages {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mainTitleArrowBack {
+  height: 46px;
+  width: 46px;
+  border-radius: 100%;
+  border: none;
+  background-color: #111111;
+  transition: 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.mainTitleArrowBack:hover {
+  background-color: #313131;
+}
+
+.mainTitlePages h1 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #ffffff;
+}

@@ -1,0 +1,31 @@
+/* FilterPostLink.module.css */
+.filterPostLink {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .filterPostLink button {
+    background-color: #191919;
+    height: 40px;
+    width: 134px;
+    color: #909090;
+    font-size: 13px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    text-transform: capitalize;
+  }
+
+  .filterPostLink button:hover {
+    background-color: #272727;
+  }
+
+  .clicked {
+    background-color: #333333;
+  }
+
+  .clicked:hover {
+    background-color: #333333;
+  }

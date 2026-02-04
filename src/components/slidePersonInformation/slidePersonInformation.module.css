@@ -1,0 +1,471 @@
+.slidePersonInformation {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  top: 0;
+  right: 0;
+  transform: translateX(0);
+  transition: 0.3s ease-in-out;
+  background-color: #08090a;
+  width: 460px;
+  height: 100vh;
+  overflow-y: scroll;
+}
+
+.headerPersonnelInformation {
+  position: relative;
+  margin: 20px;
+}
+
+.userPersonnelInformationHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.userPersonnelInformationHeader img {
+  height: 49px;
+  width: 49px;
+  border-radius: 100%;
+}
+
+.userNamePersonnelInformation {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.userNamePersonnelInformation h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+  text-transform: capitalize;
+}
+
+.userNamePersonnelInformation p {
+  text-transform: capitalize;
+  font-size: 12px;
+  font-weight: 300;
+  color: #a9a9a9;
+}
+
+.closeButton {
+  position: absolute;
+  top: 0;
+  right: 5px;
+  color: white;
+  cursor: pointer;
+  background-color: #111111;
+  transition: 0.3s ease-in-out;
+  padding: 10px;
+  border-radius: 100%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.closeButton:hover {
+  background-color: #2a2a2a;
+}
+
+/* ////////////////////////////////////////// */
+
+.middlePersonnelInformation {
+  display: flex;
+  flex-direction: column;
+  margin: 0 20px;
+  gap: 20px;
+  flex: 1;
+}
+
+.slideDetailedProductOrder {
+  display: flex;
+  align-items: stretch;
+  gap: 30px;
+  background-color: #111111;
+  border-radius: 20px;
+  padding: 8px;
+}
+
+.slideDetailedProductOrder img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.productInfoWithSlide {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+
+.childProductInfoWithSlide {
+  flex: 1;
+  height: 100%;
+}
+
+.childProductInfoWithSlide h3 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.pChildProductInfoWithSlide {
+  margin-top: 15px;
+}
+
+.pChildProductInfoWithSlide p {
+  font-size: 15px;
+  font-weight: 300;
+  color: #ababab;
+  margin-top: 5px;
+  text-transform: capitalize;
+}
+
+.secondChildProductInfoWithSlide {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.secondChildProductInfoWithSlide h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.secondChildProductInfoWithSlide h3 span {
+  color: #969696;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.leftRightSlide {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.leftRightSlide span {
+  height: 40px;
+  width: 40px;
+  border-radius: 100%;
+  border: none;
+  transition: 0.2s ease-in-out;
+  background-color: #323a41;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.leftRightSlide span:hover {
+  background-color: #40484f;
+}
+
+/* ///////////////////////////////////////// */
+
+.theDetailsOfProduct {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.productProductD {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.leftTitleKeyProduct {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: start;
+  background-color: #111111;
+  border-radius: 100px;
+  flex: 1;
+  padding: 5px 15px;
+}
+
+.leftTitleKeyProduct img {
+  height: 20px;
+  width: 20px;
+  object-fit: cover;
+}
+
+.leftTitleKeyProduct h4 {
+  font-size: 18px;
+  font-weight: 300;
+  color: #ffffff;
+}
+
+.rightKeyProduct {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.rightKeyProduct span {
+  width: 100%;
+  font-size: 18px;
+  padding: 5px 15px;
+  background-color: #111111;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 300;
+}
+
+.credibility {
+  color: #adf8a6;
+}
+
+.confirmed {
+  color: #adf8a6;
+}
+
+.returned {
+  color: #e07373;
+}
+
+.rightKeyProductSocialMedia {
+  display: flex;
+  align-items: stretch;
+  gap: 5px;
+}
+
+.parentLeftTitleKeyProduct {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: #111111;
+  border-radius: 100px;
+  flex: 1;
+  padding: 3px 3px 3px 10px;
+}
+
+.parentLeftTitleKeyProduct span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #232a2e;
+  height: 50px;
+  width: 50px;
+  border-radius: 100%;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.parentLeftTitleKeyProduct span:hover {
+  background-color: #2e3538;
+}
+
+.leftTitleKeyProductNew {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding-left: 5px;
+}
+
+.leftTitleKeyProductNew img {
+  height: 20px;
+  width: 20px;
+  object-fit: cover;
+}
+
+.leftTitleKeyProductNew h4 {
+  font-size: 18px;
+  font-weight: 300;
+  color: #ffffff;
+}
+
+.rightKeyProductSocialMedia {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rightKeyProductSocialMedia span {
+  background-color: #111111;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  width: 56px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.rightKeyProductSocialMedia span:hover {
+  background-color: #1f1f1f;
+}
+
+.actionsAcceptRejectCustomer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+.actionsAcceptRejectCustomer button {
+  flex: 1;
+  border-radius: 100px;
+  background-color: #252c30;
+  color: #ffffff;
+  display: flex;
+  padding: 10px;
+  border: none;
+  font-size: 22px;
+  text-transform: capitalize;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  gap: 10px;
+  transition: 0.2s ease-in-out;
+}
+
+.actionsAcceptRejectCustomer .reject img {
+  height: 18px;
+  width: 18px;
+}
+
+.actionsAcceptRejectCustomer .accept img {
+  height: 12px;
+  width: 18px;
+}
+
+.actionsAcceptRejectCustomer .reject:hover {
+  background-color: #2c3337;
+}
+
+.actionsAcceptRejectCustomer .accept {
+  background-color: #534ae1;
+}
+
+.actionsAcceptRejectCustomer .accept:hover {
+  background-color: #453cc5;
+}
+
+.leftTitleKeyProductNew .leftTitleKeyCommentNumber {
+  color: #919191;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+/* ///////////////////////////////////////// */
+
+.bottomPersonnelInformation {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 20px;
+}
+
+.hrBottomPersonnelInformation {
+  width: 100%;
+  height: 2px;
+  border: none;
+  background-color: #363b3e;
+}
+
+.bottomUserChange {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 20px;
+}
+
+.userBottomUserInformation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.userBottomUserInformation img {
+  height: 36px;
+  width: 36px;
+  border-radius: 100%;
+  object-fit: cover;
+  background-color: #ffffff;
+  overflow: hidden;
+  border: none;
+}
+
+.userBottomUserInformation h3 {
+  font-size: 20px;
+  font-weight: 300;
+  text-transform: capitalize;
+  color: #ffffff;
+}
+
+.carouselChangeCustomer {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.carouselChangeCustomer span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 41px;
+  width: 41px;
+  background-color: #323a41;
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+  border-radius: 100%;
+  border: none;
+  color: #ffffff;
+}
+
+.carouselChangeCustomer span:hover {
+  background-color: #444a50;
+}
+
+.productProductLinksSocial {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.productProductLinksSocial a {
+  flex: 1;
+  text-decoration: none;
+}
+
+.productProductLinksSocial a .socialMediaLinksCustomer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #111111;
+  transition: 0.2s ease-in-out;
+  cursor: pointer;
+  border: none;
+  width: 100%;
+  gap: 5px;
+  padding: 8px 15px;
+  border-radius: 100px;
+}
+
+.productProductLinksSocial a .socialMediaLinksCustomer h4 {
+  font-size: 18px;
+  font-weight: 400;
+  color: #aba6f8;
+  text-decoration: none;
+}

@@ -1,0 +1,8 @@
+.performanceByLocationPage{
+    min-height: calc(100vh - 80px);
+    background-color: #050505;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}

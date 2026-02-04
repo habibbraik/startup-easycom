@@ -1,0 +1,17 @@
+export const tasks = [
+  { id: 1, category: "Dashboard", state: true },
+  { id: 2, category: "Commende", state: true },
+  { id: 3, category: "Statistics", state: true },
+  { id: 4, category: "Products", state: true },
+  { id: 5, category: "Store", state: true },
+  { id: 6, category: "Team", state: true },
+  { id: 7, category: "Settings", state: true },
+  { id: 8, category: "Support", state: true },
+  { id: 9, category: "Clients", state: true },
+  { id: 10, category: "Notification IA", state: true },
+  { id: 11, category: "Notification conversion", state: true },
+  { id: 12, category: "Notification Store", state: true },
+  { id: 13, category: "Notification Application", state: true },
+  { id: 14, category: "Notification Commends", state: true },
+  { id: 15, category: "Notification Statistics", state: true },
+];

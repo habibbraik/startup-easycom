@@ -1,0 +1,164 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+  .react-multi-carousel-item {
+    width: fit-content !important;
+    flex: 0 0 auto !important; /* Prevent stretching */
+    margin-right: 10px !important;
+  }
+
+  .react-multi-carousel-item:last-child {
+    margin-right: 0 !important; /* Remove extra margin on the last item */
+  }
+
+  .filterCustomersOpinionPhoneSize {
+    display: block;
+    width: 100%;
+  }
+
+  .filterCustomersOpinionPhoneSize .opinion {
+    width: 100%;
+  }
+
+  .filterCustomersOpinionPhoneSize .opinion button {
+    padding: 10px 30px;
+    background-color: #111111;
+    border-radius: 100px;
+    border: none;
+    font-size: 10px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: 0.2s ease-in-out;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+
+  .filterCustomersOpinionPhoneSize .opinion button:hover {
+    background-color: #2f2f2f;
+  }
+
+  .filterCustomersOpinionPhoneSize .opinion .filteredOpinion.active {
+    background-color: #534AE1;
+  }
+
+  .filterCustomersOpinionPhoneSize .opinion .filteredOpinion.active:hover {
+    background-color: #483eca;
+  }
+
+  .filterCustomersOpinion {
+    display: none;
+  }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .filterCustomersOpinion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .filterCustomersOpinion .opinion button {
+    padding: 10px 40px;
+    background-color: #111111;
+    border-radius: 100px;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: 0.2s ease-in-out;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+
+  .filterCustomersOpinion .opinion button:hover {
+    background-color: #2f2f2f;
+  }
+
+  .filterCustomersOpinion .opinion .filteredOpinion.active {
+    background-color: #534AE1;
+  }
+
+  .filterCustomersOpinion .opinion .filteredOpinion.active:hover {
+    background-color: #483eca;
+  }
+
+  .filterCustomersOpinionPhoneSize {
+    display: none;
+  }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .filterCustomersOpinion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .filterCustomersOpinion .opinion button {
+    padding: 10px 40px;
+    background-color: #111111;
+    border-radius: 100px;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: 0.2s ease-in-out;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+
+  .filterCustomersOpinion .opinion button:hover {
+    background-color: #2f2f2f;
+  }
+
+  .filterCustomersOpinion .opinion .filteredOpinion.active {
+    background-color: #534AE1;
+  }
+
+  .filterCustomersOpinion .opinion .filteredOpinion.active:hover {
+    background-color: #483eca;
+  }
+
+  .filterCustomersOpinionPhoneSize {
+    display: none;
+  }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+  .filterCustomersOpinion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .filterCustomersOpinion .opinion button {
+    padding: 10px 40px;
+    background-color: #111111;
+    border-radius: 100px;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    transition: 0.2s ease-in-out;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+
+  .filterCustomersOpinion .opinion button:hover {
+    background-color: #2f2f2f;
+  }
+
+  .filterCustomersOpinion .opinion .filteredOpinion.active {
+    background-color: #534AE1;
+  }
+
+  .filterCustomersOpinion .opinion .filteredOpinion.active:hover {
+    background-color: #483eca;
+  }
+
+  .filterCustomersOpinionPhoneSize {
+    display: none;
+  }
+}

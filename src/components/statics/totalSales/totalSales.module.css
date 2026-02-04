@@ -1,0 +1,284 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .totalSales{
+        background-color: #111111;
+        border-radius: 20px;
+        padding: 10px 10px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height: 299px;
+    }
+    
+    .totalSalesHeaderContent{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .totalSalesTitle{
+        font-size: 14px;
+        color: #ffffff;
+        font-weight: 500;
+    }
+    
+    .filterSalesDWM{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .filterSalesDWM button{
+        padding: 5px 10px;
+        border-radius: 100px;
+        background-color: #252525;
+        font-size: 10px;
+        color: #C3C3C3;
+        font-weight: 500;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .filterSalesDWM button:hover{
+        background-color: #2c2c2c;
+    }
+    
+    .filterSalesDWM .filtered{
+        background-color: #534AE1;
+        color: #ffffff;
+        transition: .2s ease-in-out;
+    }
+    
+    .filterSalesDWM .filtered:hover{
+        background-color: #473fc2;
+    }
+    
+    .axis-text {
+        font-size: 12px;
+        fill: white;
+    }
+    
+    .grid-lines {
+        stroke: rgba(255, 255, 255, 0.1);
+    }
+
+    .areaChartNormalScreen{
+        display: none;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .totalSales{
+        background-color: #111111;
+        border-radius: 20px;
+        padding: 10px 10px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height: 299px;
+    }
+    
+    .totalSalesHeaderContent{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .totalSalesTitle{
+        font-size: 20px;
+        color: #ffffff;
+        font-weight: 500;
+    }
+    
+    .filterSalesDWM{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .filterSalesDWM button{
+        padding: 5px 10px;
+        border-radius: 100px;
+        background-color: #252525;
+        font-size: 15px;
+        color: #C3C3C3;
+        font-weight: 500;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .filterSalesDWM button:hover{
+        background-color: #2c2c2c;
+    }
+    
+    .filterSalesDWM .filtered{
+        background-color: #534AE1;
+        color: #ffffff;
+        transition: .2s ease-in-out;
+    }
+    
+    .filterSalesDWM .filtered:hover{
+        background-color: #473fc2;
+    }
+    
+    .axis-text {
+        font-size: 12px;
+        fill: white;
+    }
+    
+    .grid-lines {
+        stroke: rgba(255, 255, 255, 0.1);
+    }
+
+    .areaChartPhoneScreen{
+        display: none;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .totalSales{
+        background-color: #111111;
+        border-radius: 20px;
+        padding: 10px 10px;
+        width: 552px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .totalSalesHeaderContent{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .totalSalesTitle{
+        font-size: 14px;
+        color: #ffffff;
+        font-weight: 500;
+    }
+    
+    .filterSalesDWM{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .filterSalesDWM button{
+        padding: 5px 10px;
+        border-radius: 100px;
+        background-color: #252525;
+        font-size: 10px;
+        color: #C3C3C3;
+        font-weight: 500;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .filterSalesDWM button:hover{
+        background-color: #2c2c2c;
+    }
+    
+    .filterSalesDWM .filtered{
+        background-color: #534AE1;
+        color: #ffffff;
+        transition: .2s ease-in-out;
+    }
+    
+    .filterSalesDWM .filtered:hover{
+        background-color: #473fc2;
+    }
+    
+    
+    
+    .axis-text {
+        font-size: 12px;
+        fill: white;
+    }
+    
+    .grid-lines {
+        stroke: rgba(255, 255, 255, 0.1);
+    }
+
+    .areaChartPhoneScreen{
+        display: none;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .totalSales{
+        background-color: #111111;
+        border-radius: 20px;
+        padding: 10px 10px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height: 299px;
+    }
+    
+    .totalSalesHeaderContent{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .totalSalesTitle{
+        font-size: 20px;
+        color: #ffffff;
+        font-weight: 500;
+    }
+    
+    .filterSalesDWM{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .filterSalesDWM button{
+        padding: 5px 10px;
+        border-radius: 100px;
+        background-color: #252525;
+        font-size: 15px;
+        color: #C3C3C3;
+        font-weight: 500;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .filterSalesDWM button:hover{
+        background-color: #2c2c2c;
+    }
+    
+    .filterSalesDWM .filtered{
+        background-color: #534AE1;
+        color: #ffffff;
+        transition: .2s ease-in-out;
+    }
+    
+    .filterSalesDWM .filtered:hover{
+        background-color: #473fc2;
+    }
+
+    .axis-text {
+        font-size: 12px;
+        fill: white;
+    }
+    
+    .grid-lines {
+        stroke: rgba(255, 255, 255, 0.1);
+    }
+
+    .areaChartPhoneScreen{
+        display: none;
+    }
+}

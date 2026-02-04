@@ -1,0 +1,37 @@
+.productsStatics {
+  background-color: black;
+  height: 100%;
+  padding: 30px 20px;
+}
+
+.productsContent h1 {
+  font-size: 24px;
+  color: #ffffff;
+  font-weight: 500;
+  padding-left: 5px;
+}
+
+/* Use a dedicated class for the input to ensure styling is applied */
+.searchInput {
+  margin-top: 20px;
+  width: 386px;
+  height: 45px;
+  border-radius: 100px;
+  padding: 10px 20px;
+  border: 0;
+  outline: none;
+  background:#111111;
+}
+
+.searchInput:focus {
+    border: 0;
+    outline: none; /* removes the default focus outline */
+  }
+
+.productCardsItems {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}

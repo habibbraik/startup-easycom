@@ -1,0 +1,1247 @@
+/* Styles for Phones */
+@media (max-width: 768px) {
+  .add-product-container {
+    width: 100%;
+    height: 100%;
+    padding:20;
+    background-color:#050505;
+  }
+
+  .form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .form-container .header-form-container .mainTitlePages {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .mainTitleArrowBack {
+    height: 47px;
+    width: 47px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mainTitlePages h1 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #ffffff;
+    text-transform: capitalize;
+  }
+
+  .form-container .left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .oppositeTwoInputs {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  #descriptionInputGroup {
+    height: 328px;
+    width: 100%;
+    border: 20px;
+  }
+
+  .firstTwoLeftInputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    height: 100%;
+    width: 100%;
+  }
+
+  .input-group label {
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+    margin-left: 20px;
+  }
+
+  #inputs-group-input {
+    width: 100%;
+    background-color: #101010;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 300;
+    color: #919191;
+    height: 50px;
+  }
+
+  .input-group textarea {
+    height: 100%;
+    width: 100%;
+    background-color: #101010;
+    resize: none;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 300;
+    color: #919191;
+    outline: none;
+  }
+
+  .input-group #sinisterFeatures,
+  .input-group #competitors-textarea,
+  .input-group #productType-textarea {
+    height: 165px;
+  }
+
+  .input-group .parent-product-post {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .parent-product-post .product-post {
+    height: 475px;
+    width: 100%;
+    border: 2px dashed #373737;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .input-group .parent-product-type {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+  }
+
+  .parent-product-type .product-type.theLargeOne {
+    height: 164px;
+  }
+
+  .parent-product-type .product-type {
+    height: 135px;
+    width: 100%;
+    border-radius: 20px;
+    border: 2px dashed #373737;
+  }
+
+  /*button*/
+  .form-container button {
+    width: 159px;
+    height: 45px;
+    border-radius: 100px;
+    color: #ffffff;
+    background-color: #534AE1;
+    border: none;
+    font-size: 16px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+  }
+
+  .form-container button:hover {
+    background-color: #453cc6;
+  }
+
+  #submitSmallScreenAddProduct {
+    display: block;
+    width: 100%;
+  }
+
+  #unlessSmallScreenAddProduct {
+    display: none;
+  }
+
+  .contentPostLinkAddCard {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .cardSelectedLinked {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #101010;
+    border-radius: 20px;
+    padding: 10px;
+  }
+
+  .cardSelectedLinkedHeader {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .cardSelectedLinkedHeader p {
+    font-size: 11px;
+    font-weight: 300;
+    color: #919191;
+    flex: 1;
+  }
+
+  .cardSelectedLinkedHeader span {
+    font-size: 10px;
+    font-weight: 200;
+    color: #C7C7C7;
+  }
+
+  .middleCardSelectedLinked {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .middleCardSelectedLinked img {
+    height: 140px;
+    object-fit: cover;
+    border-radius: 20px;
+    width: 100%;
+    border: none;
+  }
+
+  .twoImgsMiddleCardSelectedLinked {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 50%;
+  }
+
+  .twoImgsMiddleCardSelectedLinked img {
+    height: 100%;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .addPostLInkEmpty img {
+    height: 34px;
+    width: 34px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty p {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #5D5D5D;
+  }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .add-product-container {
+    width: 100%;
+    height: 100%;
+    padding:20;
+    background-color:#050505
+  }
+
+  .form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .form-container .header-form-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mainTitlePages {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: capitalize;
+  }
+
+  .mainTitleArrowBack {
+    height: 47px;
+    width: 47px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mainTitlePages h1 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #ffffff;
+  }
+
+  .form-container .left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .oppositeTwoInputs {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .firstTwoLeftInputs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    height: 100%;
+    width: 100%;
+  }
+
+  .input-group label {
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+    margin-left: 20px;
+  }
+
+  #inputs-group-input {
+    width: 100%;
+    background-color: #101010;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 300;
+    color: #919191;
+    height: 50px;
+  }
+
+  .input-group textarea {
+    height: 100%;
+    width: 100%;
+    background-color: #101010;
+    resize: none;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 300;
+    color: #919191;
+    outline: none;
+  }
+
+  .input-group #sinisterFeatures,
+  .input-group #competitors-textarea,
+  .input-group #productType-textarea {
+    height: 135px;
+  }
+
+  .input-group .parent-product-post {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .parent-product-post .product-post {
+    height: 338px;
+    width: 100%;
+    border: 2px dashed #373737;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .input-group .parent-product-type {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+  }
+
+  .parent-product-type .product-type.theLargeOne {
+    /* height: 164px; */
+  }
+
+  .parent-product-type .product-type {
+    flex: 1;
+    width: 100%;
+    border-radius: 20px;
+    border: 2px dashed #373737;
+  }
+
+  /*button*/
+  .form-container button {
+    width: 159px;
+    height: 35px;
+    border-radius: 100px;
+    color: #ffffff;
+    background-color: #534AE1;
+    border: none;
+    font-size: 18px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+  }
+
+  .form-container button:hover {
+    background-color: #453cc6;
+  }
+
+  #submitSmallScreenAddProduct {
+    display: none;
+  }
+
+  .contentPostLinkAddCard {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .cardSelectedLinked {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #101010;
+    border-radius: 20px;
+    padding: 10px;
+  }
+
+  .cardSelectedLinkedHeader {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .cardSelectedLinkedHeader p {
+    font-size: 11px;
+    font-weight: 300;
+    color: #919191;
+    flex: 1;
+  }
+
+  .cardSelectedLinkedHeader span {
+    font-size: 10px;
+    font-weight: 200;
+    color: #C7C7C7;
+  }
+
+  .middleCardSelectedLinked {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .middleCardSelectedLinked img {
+    height: 140px;
+    object-fit: cover;
+    border-radius: 20px;
+    width: 100%;
+    border: none;
+  }
+
+  .twoImgsMiddleCardSelectedLinked {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 50%;
+  }
+
+  .twoImgsMiddleCardSelectedLinked img {
+    height: 100%;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .addPostLInkEmpty img {
+    height: 34px;
+    width: 34px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty p {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #5D5D5D;
+  }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .add-product-container {
+    width: 100%;
+    height: 100%;
+    padding:20;
+    background-color:#050505
+  }
+
+  .form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .form-container .header-form-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mainTitlePages {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .mainTitleArrowBack {
+    height: 46px;
+    width: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mainTitlePages h1 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #ffffff;
+    text-transform: capitalize;
+  }
+
+  .form-container .left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .oppositeTwoInputs {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .firstTwoLeftInputs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    height: 100%;
+    width: 100%;
+  }
+
+  .input-group label {
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+    margin-left: 20px;
+  }
+
+  #inputs-group-input {
+    width: 100%;
+    background-color: #101010;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 300;
+    color: #919191;
+  }
+
+  .input-group textarea {
+    height: 100%;
+    width: 100%;
+    background-color: #101010;
+    resize: none;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 300;
+    color: #919191;
+    outline: none;
+  }
+
+  .input-group #sinisterFeatures,
+  .input-group #competitors-textarea,
+  .input-group #productType-textarea {
+    height: 135px;
+  }
+
+  .input-group .parent-product-post {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .parent-product-post .product-post {
+    height: 338px;
+    width: 100%;
+    border: 2px dashed #373737;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+  }
+
+  .parent-product-post .product-post:hover {
+    background-color: #1010104c;
+  }
+
+  .input-group .parent-product-type {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+  }
+
+  .product-type {
+    height: 164px;
+    width: 100%;
+    border-radius: 20px;
+    border: 2px dashed #373737;
+  }
+
+  /*button*/
+  .form-container button {
+    width: 159px;
+    height: 45px;
+    border-radius: 100px;
+    color: #ffffff;
+    background-color: #534AE1;
+    border: none;
+    font-size: 16px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+  }
+
+  .form-container button:hover {
+    background-color: #453cc6;
+  }
+
+  #submitSmallScreenAddProduct {
+    display: none;
+  }
+
+  .contentPostLinkAddCard {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .cardSelectedLinked {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #101010;
+    border-radius: 20px;
+    padding: 10px;
+  }
+
+  .cardSelectedLinkedHeader {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .cardSelectedLinkedHeader p {
+    font-size: 15px;
+    font-weight: 300;
+    color: #919191;
+    flex: 1;
+  }
+
+  .cardSelectedLinkedHeader span {
+    font-size: 14px;
+    font-weight: 200;
+    color: #C7C7C7;
+  }
+
+  .middleCardSelectedLinked {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .middleCardSelectedLinked img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    width: 100%;
+    border: none;
+  }
+
+  .twoImgsMiddleCardSelectedLinked {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 50%;
+  }
+
+  .twoImgsMiddleCardSelectedLinked img {
+    height: 100%;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .addPostLInkEmpty img {
+    height: 34px;
+    width: 34px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty p {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #5D5D5D;
+  }
+
+  .contentAutomationType {
+    height: 100%;
+    width: 100%;
+    background-color: #101010;
+    border-radius: 20px;
+    padding: 10px 20px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    scrollbar-color: #888888 transparent;
+  }
+
+  .contentAutomationType::-webkit-scrollbar-button {
+    display: none;
+  }
+
+  .automationSelected {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .automationSelectedLinkedHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .automationSelectedLinkedHeader p {
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #D7D7D7;
+    font-weight: 400;
+  }
+
+  .automationSelectedLinkedHeader span {
+    color: #626262;
+    font-size: 13px;
+    font-weight: 400;
+  }
+
+  .middleAutomationSelected {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex: 1;
+  }
+
+  .middleAutomationSelected span {
+    width: 107px;
+    height: 35px;
+    border: none;
+    background-color: #181818;
+    border-radius: 30px;
+    color: #D2D2D2;
+    font-size: 12px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bottomAutomationSelectedLinked {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .keywordsItem {
+    border: 2px dashed #888888;
+    border-radius: 30px;
+    padding: 8px 20px;
+    font-size: 12px;
+    font-weight: 300;
+    color: #888888;
+    user-select: none;
+  }
+
+  .addAutomationEmpty {
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+  }
+
+  .addAutomationEmpty:hover {
+    background-color: #1010105d;
+  }
+
+  .addAutomationEmpty img {
+    height: 34px;
+    width: 34px;
+    object-fit: cover;
+  }
+
+  .addAutomationEmpty p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #5D5D5D;
+  }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+  .add-product-container {
+    width: 100%;
+    height: 100%;
+    padding:20;
+    background-color:#050505
+  }
+
+  .form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .form-container .header-form-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mainTitlePages {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .mainTitleArrowBack {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 76px;
+    width: 76px;
+    border-radius: 100%;
+  }
+
+  .mainTitlePages h1 {
+    font-size: 40px;
+    font-weight: 500;
+    color: #ffffff;
+    text-transform: capitalize;
+  }
+
+  .form-container .left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .oppositeTwoInputs {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .firstTwoLeftInputs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    height: 100%;
+    width: 100%;
+  }
+
+  .input-group label {
+    font-size: 24px;
+    font-weight: 300;
+    color: #ffffff;
+    margin-left: 20px;
+  }
+
+  #inputs-group-input {
+    width: 100%;
+    background-color: #101010;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 300;
+    color: #919191;
+    height: 61px;
+  }
+
+  .input-group textarea {
+    height: 100%;
+    width: 100%;
+    background-color: #101010;
+    resize: none;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 300;
+    color: #919191;
+    outline: none;
+  }
+
+  .input-group #sinisterFeatures,
+  .input-group #competitors-textarea,
+  .input-group #productType-textarea {
+    height: 164px;
+  }
+
+  .input-group .parent-product-post {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .parent-product-post .product-post {
+    height: 540px;
+    width: 100%;
+    border: 2px dashed #373737;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .input-group .parent-product-type {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+  }
+
+  .parent-product-type .product-type.theLargeOne {
+    height: 235px;
+  }
+
+  .parent-product-type .product-type {
+    height: 164px;
+    width: 100%;
+    border-radius: 20px;
+    border: 2px dashed #373737;
+  }
+
+  /*button*/
+  .form-container button {
+    width: 200px;
+    height: 52px;
+    border-radius: 100px;
+    color: #ffffff;
+    background-color: #534AE1;
+    border: none;
+    font-size: 16px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+  }
+
+  .form-container button:hover {
+    background-color: #453cc6;
+  }
+
+  #submitSmallScreenAddProduct {
+    display: none;
+  }
+
+  .contentPostLinkAddCard {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .cardSelectedLinked {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #101010;
+    border-radius: 20px;
+    padding: 10px;
+  }
+
+  .cardSelectedLinkedHeader {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .cardSelectedLinkedHeader p {
+    font-size: 15px;
+    font-weight: 300;
+    color: #919191;
+    flex: 1;
+  }
+
+  .cardSelectedLinkedHeader span {
+    font-size: 14px;
+    font-weight: 200;
+    color: #C7C7C7;
+  }
+
+  .middleCardSelectedLinked {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .middleCardSelectedLinked img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    width: 100%;
+    border: none;
+  }
+
+  .twoImgsMiddleCardSelectedLinked {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 50%;
+  }
+
+  .twoImgsMiddleCardSelectedLinked img {
+    height: 100%;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .addPostLInkEmpty img {
+    height: 34px;
+    width: 34px;
+    object-fit: cover;
+  }
+
+  .addPostLinkEmpty p {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #5D5D5D;
+  }
+
+  .contentAutomationType {
+    height: 100%;
+    width: 100%;
+    background-color: #101010;
+    border-radius: 20px;
+    padding: 10px 20px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    scrollbar-color: #888888 transparent;
+  }
+
+  .contentAutomationType::-webkit-scrollbar-button {
+    display: none;
+  }
+
+  .automationSelected {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .automationSelectedLinkedHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .automationSelectedLinkedHeader p {
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #D7D7D7;
+    font-weight: 400;
+  }
+
+  .automationSelectedLinkedHeader span {
+    color: #626262;
+    font-size: 13px;
+    font-weight: 400;
+  }
+
+  .middleAutomationSelected {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex: 1;
+  }
+
+  .middleAutomationSelected span {
+    width: 107px;
+    height: 35px;
+    border: none;
+    background-color: #181818;
+    border-radius: 30px;
+    color: #D2D2D2;
+    font-size: 12px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bottomAutomationSelectedLinked {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .keywordsItem {
+    border: 2px dashed #888888;
+    border-radius: 30px;
+    padding: 8px 20px;
+    font-size: 12px;
+    font-weight: 300;
+    color: #888888;
+    user-select: none;
+  }
+
+  .addAutomationEmpty {
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+  }
+
+  .addAutomationEmpty:hover {
+    background-color: #1010105d;
+  }
+
+  .addAutomationEmpty img {
+    height: 34px;
+    width: 34px;
+    object-fit: cover;
+  }
+
+  .addAutomationEmpty p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #5D5D5D;
+  }
+}

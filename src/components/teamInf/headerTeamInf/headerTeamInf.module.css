@@ -1,0 +1,100 @@
+/* components/headerTeamInf.module.css */
+.headerTeamInf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerTeamInf input {
+  height: 45px;
+  width: 436px;
+  font-size: 16px;
+  color: #636363;
+  background-color: #101010;
+  padding: 0 15px; /* Add padding for better visual appearance */
+  border: none; /* Remove default border */
+  border-radius: 5px; /* Add some border radius for a softer look */
+}
+
+.actionsAddingTeamTasks {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.actionsAddingTeamTasks a {
+  height: fit-content;
+  width: fit-content;
+  text-decoration: none; /* Remove default link underline */
+}
+
+.actionsAddingTeamTasks a button {
+  height: 45px;
+  padding: 0 30px;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  color: #ffffff;
+  text-transform: capitalize;
+  font-size: 16px;
+}
+
+.addRole {
+  background-color: #191919;
+  color: #ABA6F8;
+}
+
+.addEmployee {
+  background-color: #534AE1;
+}
+
+.addRole:hover {
+  background-color: #262626;
+}
+
+.addEmployee:hover {
+  background-color: #473ec3;
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .headerTeamInf input {
+    height: 45px;
+    width: 436px;
+    font-size: 16px;
+  }
+
+  .actionsAddingTeamTasks a button {
+    height: 45px;
+    font-size: 16px;
+  }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .headerTeamInf input {
+    height: 47px;
+    width: 400px;
+    font-size: 14px;
+  }
+
+  .actionsAddingTeamTasks a button {
+    height: 47px;
+    font-size: 16px;
+  }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+  .headerTeamInf input {
+    height: 67px;
+    width: 537px;
+    font-size: 20px;
+  }
+
+  .actionsAddingTeamTasks a button {
+    height: 67px;
+    font-size: 20px;
+  }
+}

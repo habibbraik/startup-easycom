@@ -1,0 +1,38 @@
+.headerStaticsCard {
+  height: 129px;
+  width: 271px;
+  border-radius: 20px;
+  border: none;
+  background-color: #111111;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.headerStaticsCardTitles h2 {
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.headerStaticsCardTitles p {
+  font-size: 10px;
+  font-weight: 200;
+  color: #c3c3c3;
+  margin-top: 5px;
+  text-transform: capitalize;
+}
+
+.headerStaticsCardTitles p span {
+  color: #aba6f8;
+  font-size: 10px;
+  font-weight: 300;
+}
+
+.headerStaticsCard span {
+  font-size: 32px;
+  color: #dedede;
+  font-weight: 500;
+}

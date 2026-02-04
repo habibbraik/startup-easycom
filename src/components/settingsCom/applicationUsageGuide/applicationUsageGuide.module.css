@@ -1,0 +1,58 @@
+.applicationUsageGuide {
+  padding: 30px 40px;
+  background-color: #101010;
+  border-radius: 20px;
+  border: none;
+}
+
+.applicationUsageGuide h1 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #ffffff;
+  text-transform: capitalize;
+  margin-bottom: 40px;
+}
+
+.contentVideosUsageGuide {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 40px;
+  row-gap: 20px;
+}
+
+.singleVideoUsageGuide {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 220px;
+}
+
+.singleVideoUsageGuide img {
+  height: 70%;
+  width: 100%;
+  overflow: hidden;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 1px solid #ffffff;
+  cursor: pointer;
+}
+
+.additionalInformationAboutUsageVideo {
+  padding-left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.additionalInformationAboutUsageVideo h3 {
+  font-size: 14px;
+  font-weight: 300;
+  color: #cecece;
+  flex: 1;
+}
+
+.additionalInformationAboutUsageVideo span {
+  color: #616161;
+  font-size: 12px;
+  font-weight: 300;
+}

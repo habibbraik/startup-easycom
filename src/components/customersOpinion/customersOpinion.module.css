@@ -1,0 +1,327 @@
+/* customersOpinion.module.css */
+
+/* Styles for Mobile */
+@media (max-width: 768px) {
+  .parentCustomersOpinion {
+    display: flex;
+    padding: 0 10px;
+  }
+
+  .childCustomersOpinion {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .customersOpinion {
+    padding: 10px 10px 20px 10px;
+    border-radius: 20px;
+    background-color: #111111;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s ease-in-out;
+    width: 100%;
+  }
+
+  .customerOpinionHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .customerOpinionHeader img {
+    height: 36px;
+    width: 36px;
+    border-radius: 100%;
+    background-color: #f1f1f1;
+    object-fit: cover;
+    border: none;
+    overflow: hidden;
+  }
+
+  .customerOpinionHeaderInformation {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .customerOpinionHeaderInformation h3 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #ffffff;
+  }
+
+  .customerOpinionHeaderInformation span {
+    font-size: 10px;
+    font-weight: 500;
+    color: #909090;
+  }
+
+  .customersOpinion p {
+    font-size: 12px;
+    font-weight: 300;
+    color: #ffffff;
+    line-height: 1.5;
+  }
+
+  .carousel-container {
+    max-width: fit-content; /* Adjust based on your design */
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden; /* Prevents width from expanding */
+  }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .parentCustomersOpinion {
+    display: flex;
+    padding: 0 10px;
+  }
+
+  .childCustomersOpinion {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .customersOpinion {
+    padding: 10px 10px 20px 10px;
+    border-radius: 20px;
+    background-color: #111111;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s ease-in-out;
+    width: 100%;
+  }
+
+  .customerOpinionHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .customerOpinionHeader img {
+    height: 36px;
+    width: 36px;
+    border-radius: 100%;
+    background-color: #f1f1f1;
+    object-fit: cover;
+    border: none;
+    overflow: hidden;
+  }
+
+  .customerOpinionHeaderInformation {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .customerOpinionHeaderInformation h3 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #ffffff;
+  }
+
+  .customerOpinionHeaderInformation span {
+    font-size: 10px;
+    font-weight: 500;
+    color: #909090;
+  }
+
+  .customersOpinion p {
+    font-size: 12px;
+    font-weight: 300;
+    color: #ffffff;
+    line-height: 1.5;
+  }
+
+  .carousel-container {
+    max-width: fit-content; /* Adjust based on your design */
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden; /* Prevents width from expanding */
+  }
+
+  .carousel {
+    width: 100%;
+  }
+
+  .carousel-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    padding: 10px;
+  }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .parentCustomersOpinion {
+    display: flex;
+    padding: 0 10px;
+  }
+
+  .childCustomersOpinion {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .customersOpinion {
+    padding: 10px 10px 20px 10px;
+    border-radius: 20px;
+    background-color: #111111;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s ease-in-out;
+  }
+
+  .customerOpinionHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .customerOpinionHeader img {
+    height: 36px;
+    width: 36px;
+    border-radius: 100%;
+    background-color: #f1f1f1;
+    object-fit: cover;
+    border: none;
+    overflow: hidden;
+  }
+
+  .customerOpinionHeaderInformation {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .customerOpinionHeaderInformation h3 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #ffffff;
+  }
+
+  .customerOpinionHeaderInformation span {
+    font-size: 10px;
+    font-weight: 500;
+    color: #909090;
+  }
+
+  .customersOpinion p {
+    font-size: 12px;
+    font-weight: 300;
+    color: #ffffff;
+    line-height: 1.5;
+  }
+
+  .carousel-container {
+    max-width: 1100px; /* Adjust based on your design */
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden; /* Prevents width from expanding */
+  }
+
+  .carousel {
+    width: 100%;
+  }
+
+  .carousel-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    padding: 10px;
+  }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+  .parentCustomersOpinion {
+    display: flex;
+    padding: 0 10px;
+  }
+
+  .childCustomersOpinion {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .customersOpinion {
+    padding: 10px 10px 20px 10px;
+    border-radius: 20px;
+    background-color: #111111;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s ease-in-out;
+  }
+
+  .customerOpinionHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .customerOpinionHeader img {
+    height: 46px;
+    width: 46px;
+    border-radius: 100%;
+    background-color: #f1f1f1;
+    object-fit: cover;
+    border: none;
+    overflow: hidden;
+  }
+
+  .customerOpinionHeaderInformation {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .customerOpinionHeaderInformation h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+  }
+
+  .customerOpinionHeaderInformation span {
+    font-size: 13px;
+    font-weight: 500;
+    color: #909090;
+  }
+
+  .customersOpinion p {
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+    line-height: 1.5;
+  }
+
+  .carousel-container {
+    max-width: fit-content; /* Adjust based on your design */
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden; /* Prevents width from expanding */
+  }
+
+  .carousel {
+    width: 100%;
+  }
+
+  .carousel-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,123 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .performanceByTargetGroup{
+        background: #111111;
+        padding: 10px 20px;
+        border-radius: 20px;
+        width: 100%;
+        height: 200px;
+    }
+    
+    .performanceByTargetGroup .chartTitle {
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 8px;
+        color: #ffffff;
+    }
+    
+    .performanceByTargetGroup .stats {
+        display: flex;
+        gap: 15px;
+        font-size: 10px;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: #C3C3C3;
+    }
+    
+    .stats b {
+        color: #ABA6F8;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .performanceByTargetGroup{
+        background: #111111;
+        padding: 10px 20px;
+        border-radius: 20px;
+        width: 100%;
+        height: 300px;
+    }
+    
+    .performanceByTargetGroup .chartTitle {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 8px;
+        color: #ffffff;
+    }
+    
+    .performanceByTargetGroup .stats {
+        display: flex;
+        gap: 15px;
+        font-size: 16px;
+        margin-bottom: 18px;
+        font-weight: 500;
+        color: #C3C3C3;
+    }
+    
+    .stats b {
+        color: #ABA6F8;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .performanceByTargetGroup{
+        background: #111111;
+        padding: 10px 20px;
+        border-radius: 20px;
+        width: 333px;
+        height: 200px;
+    }
+    
+    .performanceByTargetGroup .chartTitle {
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 8px;
+        color: #ffffff;
+    }
+    
+    .performanceByTargetGroup .stats {
+        display: flex;
+        gap: 15px;
+        font-size: 10px;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: #C3C3C3;
+    }
+    
+    .stats b {
+        color: #ABA6F8;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .performanceByTargetGroup{
+        background: #111111;
+        padding: 10px 20px;
+        border-radius: 20px;
+        width: 501px;
+        height: 267px;
+    }
+    
+    .performanceByTargetGroup .chartTitle {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 8px;
+        color: #ffffff;
+    }
+    
+    .performanceByTargetGroup .stats {
+        display: flex;
+        gap: 15px;
+        font-size: 16px;
+        margin-bottom: 18px;
+        font-weight: 500;
+        color: #C3C3C3;
+    }
+    
+    .stats b {
+        color: #ABA6F8;
+    }
+}

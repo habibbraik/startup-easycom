@@ -1,0 +1,287 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .upload-add-employee-container {
+        height: 100%;
+    }
+    
+    .upload-add-employee-box {
+        width: 100%;
+        height: 157px;
+        border: 2px dashed #555;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        cursor: pointer;
+        border-radius: 8px;
+        text-align: center;
+        color: #888;
+        transition: border 0.3s ease;
+        position: relative;
+    }
+    
+    .upload-add-employee-box.fill{
+        border: 2px solid #555;
+    }
+    
+    .remove-add-employee-btn{
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        background-color: #636363;
+        padding: 5px;
+        border-radius: 100%;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+    }
+    
+    .remove-add-employee-btn:hover{
+        background-color: #444444;
+    }
+    
+    .upload-add-employee-box:hover {
+        border-color: #333;
+    }
+    
+    .upload-add-employee-placeholder {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .upload-add-employee-icon {
+        font-size: 24px;
+    }
+    
+    .upload-add-employee-container input[type="file"] {
+        display: none;
+    }
+    
+    .preview-add-employee-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .upload-add-employee-container {
+        height: 100%;
+    }
+    
+    .upload-add-employee-box {
+        width: 467px;
+        height: 157px;
+        border: 2px dashed #555;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        cursor: pointer;
+        border-radius: 8px;
+        text-align: center;
+        color: #888;
+        transition: border 0.3s ease;
+        position: relative;
+    }
+    
+    .upload-add-employee-box.fill{
+        border: 2px solid #555;
+    }
+    
+    .remove-add-employee-btn{
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        background-color: #636363;
+        padding: 5px;
+        border-radius: 100%;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+    }
+    
+    .remove-add-employee-btn:hover{
+        background-color: #444444;
+    }
+    
+    .upload-add-employee-box:hover {
+        border-color: #333;
+    }
+    
+    .upload-add-employee-placeholder {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .upload-add-employee-icon {
+        font-size: 24px;
+    }
+    
+    .upload-add-employee-container input[type="file"] {
+        display: none;
+    }
+    
+    .preview-add-employee-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .upload-add-employee-container {
+        height: 100%;
+    }
+    
+    .upload-add-employee-box {
+        width: 158px;
+        height: 100%;
+        border: 2px dashed #555;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        cursor: pointer;
+        border-radius: 8px;
+        text-align: center;
+        color: #888;
+        transition: border 0.3s ease;
+        position: relative;
+    }
+    
+    .upload-add-employee-box.fill{
+        border: 2px solid #555;
+    }
+    
+    .remove-add-employee-btn{
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        background-color: #636363;
+        padding: 5px;
+        border-radius: 100%;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+    }
+    
+    .remove-add-employee-btn:hover{
+        background-color: #444444;
+    }
+    
+    .upload-add-employee-box:hover {
+        border-color: #333;
+    }
+    
+    .upload-add-employee-placeholder {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .upload-add-employee-icon {
+        font-size: 24px;
+    }
+    
+    .upload-add-employee-container input[type="file"] {
+        display: none;
+    }
+    
+    .preview-add-employee-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .upload-add-employee-container {
+        height: 100%;
+    }
+    
+    .upload-add-employee-box {
+        width: 290px;
+        height: 100%;
+        border: 2px dashed #555;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        cursor: pointer;
+        border-radius: 8px;
+        text-align: center;
+        color: #888;
+        transition: border 0.3s ease;
+        position: relative;
+    }
+    
+    .upload-add-employee-box.fill{
+        border: 2px solid #555;
+    }
+    
+    .remove-add-employee-btn{
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        background-color: #636363;
+        padding: 5px;
+        border-radius: 100%;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+    }
+    
+    .remove-add-employee-btn:hover{
+        background-color: #444444;
+    }
+    
+    .upload-add-employee-box:hover {
+        border-color: #333;
+    }
+    
+    .upload-add-employee-placeholder {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .upload-add-employee-icon {
+        font-size: 24px;
+    }
+    
+    .upload-add-employee-container input[type="file"] {
+        display: none;
+    }
+    
+    .preview-add-employee-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+}

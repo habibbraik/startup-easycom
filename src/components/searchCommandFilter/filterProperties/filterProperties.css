@@ -1,0 +1,102 @@
+.filterProperties{
+    position: absolute;
+    right: 0;
+    top: -15;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #171B1E;
+    border-radius: 20px;
+    padding: 20px;
+    width: 281px;
+}
+
+.filterPropertiesHeader{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* .filterPropertiesHeader img{
+    height: 27px;
+    width: 27px;
+} */
+
+.filterPropertiesHeader h3{
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #ffffff;
+}
+
+.middleFilterProperties{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.productFilterProperties{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.productFilterProperties h4{
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ffffff;
+}
+
+.inputOfChangeFilter{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #20262A;
+    height: 34px;
+    width: 100%;
+    border-radius: 50px;
+    border: none;
+    padding: 5px 3px 5px 20px;
+}
+
+.inputOfChangeFilter span{
+    text-transform: capitalize;
+    font: 16px;
+    font-weight: 200;
+    color: #A2A5A7;
+}
+
+.inputOfChangeFilter .changeFilterArrows{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.inputOfChangeFilter .changeFilterArrows span{
+    background-color: #323A41;
+    height: 29px;
+    width: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: .2s ease-in-out;
+    border-radius: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.inputOfChangeFilter .changeFilterArrows span:hover{
+    background-color: #3e4449;
+}
+
+.filterProperties button{
+    width: 40%;
+    background-color: #534AE1;
+    border-radius: 50px;
+    padding: 15px 20px;
+    font-size: 20px;
+    font-weight: 400;
+    color: #ffffff;
+}

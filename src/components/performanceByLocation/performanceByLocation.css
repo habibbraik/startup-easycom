@@ -1,0 +1,278 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .performanceByLocationCom{
+        display: none;
+    }
+
+    .performanceByLocationPhoneSize{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .locationsProgressPhoneSize{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #111111;
+        border-radius: 20px;
+        min-height: 100%;
+    }
+    
+    .locationProgressChild{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .locationContent{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+    
+    .locationContent h3{
+        font-size: 16px;
+        font-weight: 300;
+        width: 85px;
+        color: #ADADAD;
+        text-transform: capitalize;
+    }
+    
+    .locationContent .lineProgress{
+        width: 140px;
+        height: 12px;
+        background-color: #1E1E1E;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .lineProgress .lineProgressProgress{
+        display: block;
+        height: 100%;
+        background-color: #ABA6F8;
+        border-radius: 10px;
+        transition: width .3s ease-in-out;
+    }
+    
+    .locationContent span{
+        font-size: 16px;
+        font-weight: 300;
+        color: #ADADAD;
+        text-align: center;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .performanceByLocationPhoneSize{
+        display: none;
+    }
+
+    .performanceByLocationCom{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .locationsProgress{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #111111;
+        border-radius: 20px;
+        min-height: 100%;
+    }
+    
+    .locationProgressChild{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .locationContent{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+    
+    .locationContent h3{
+        font-size: 16px;
+        font-weight: 300;
+        width: 85px;
+        color: #ADADAD;
+        text-transform: capitalize;
+    }
+    
+    .locationContent .lineProgress{
+        width: 140px;
+        height: 12px;
+        background-color: #1E1E1E;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .lineProgress .lineProgressProgress{
+        display: block;
+        height: 100%;
+        background-color: #ABA6F8;
+        border-radius: 10px;
+        transition: width .3s ease-in-out;
+    }
+    
+    .locationContent span{
+        font-size: 16px;
+        font-weight: 300;
+        color: #ADADAD;
+        text-align: center;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .performanceByLocationPhoneSize{
+        display: none;
+    }
+
+    .performanceByLocationCom{
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .locationsProgress{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #111111;
+        border-radius: 20px;
+        min-height: 100%;
+    }
+    
+    .locationProgressChild{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+    
+    .locationContent{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+    
+    .locationContent h3{
+        font-size: 16px;
+        font-weight: 300;
+        width: 85px;
+        color: #ADADAD;
+        text-transform: capitalize;
+    }
+    
+    .locationContent .lineProgress{
+        width: 140px;
+        height: 12px;
+        background-color: #1E1E1E;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .lineProgress .lineProgressProgress{
+        display: block;
+        height: 100%;
+        background-color: #ABA6F8;
+        border-radius: 10px;
+        transition: width .3s ease-in-out;
+    }
+    
+    .locationContent span{
+        font-size: 16px;
+        font-weight: 300;
+        color: #ADADAD;
+        text-align: center;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .performanceByLocationPhoneSize{
+        display: none;
+    }
+    
+    .performanceByLocationCom{
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .locationsProgress{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #111111;
+        border-radius: 20px;
+        min-height: 100px;
+        height: auto;
+        
+    }
+    
+    .locationProgressChild{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .locationContent{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+    
+    .locationContent h3{
+        font-size: 24px;
+        font-weight: 300;
+        width: 125px;
+        color: #ADADAD;
+        text-transform: capitalize;
+    }
+    
+    .locationContent .lineProgress{
+        width: 189px;
+        height: 14px;
+        background-color: #1E1E1E;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .lineProgress .lineProgressProgress{
+        display: block;
+        height: 100%;
+        background-color: #ABA6F8;
+        border-radius: 10px;
+        transition: width .3s ease-in-out;
+    }
+    
+    .locationContent span{
+        font-size: 24px;
+        font-weight: 300;
+        color: #ADADAD;
+        text-align: center;
+    }
+    
+}

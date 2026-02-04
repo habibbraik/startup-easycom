@@ -1,0 +1,34 @@
+.filterSettings {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.filterSettingsItem {
+  font-size: 16px;
+  color: #686868;
+  font-weight: 400;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  position: relative;
+}
+
+.filterSettingsItem.active,
+.filterSettingsItem:hover {
+  color: #BCBCBC;
+}
+
+.filterSettingsItem::before {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 0;
+  background-color: #BCBCBC;
+  bottom: -5px;
+  left: 0;
+  transition: width 0.2s ease-in-out;
+}
+
+.filterSettingsItem.active::before {
+  width: 30%;
+}

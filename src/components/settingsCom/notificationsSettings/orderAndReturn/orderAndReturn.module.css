@@ -1,0 +1,67 @@
+.orderAndReturn {
+  background-color: #101010;
+  border-radius: 20px;
+  border: none;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.orderAndReturn h1 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.ordersAndReturnNotificationsContent {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 80px;
+  row-gap: 20px;
+}
+
+.singleItemOrderAndReturnNot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.singleItemOrderAndReturnNot h3 {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 300;
+  color: #cecece;
+}
+
+/* Toggle Button Styles (if you have any toggle styles in your original CSS, add them here) */
+.toggleBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  width: 50px;
+  height: 24px;
+  border-radius: 12px;
+  background-color: #555;
+  transition: background-color 0.3s ease;
+}
+
+.toggleBtn.active {
+  background-color: #534ae1;
+}
+
+.toggleThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.toggleThumb.active {
+  transform: translateX(26px);
+}

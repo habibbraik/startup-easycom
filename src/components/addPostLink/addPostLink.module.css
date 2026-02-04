@@ -1,0 +1,36 @@
+/* AddPostLink.module.css */
+.parentAddPostLink {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .headerAddPostLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .headerAddPostLink button {
+    border-radius: 100px;
+    border: none;
+    background-color: #534AE1;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    padding: 10px 30px;
+  }
+
+  .headerAddPostLink button:hover {
+    background-color: #3f37b4;
+  }
+
+  .addPostLink {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 100%;
+  }

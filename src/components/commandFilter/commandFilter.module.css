@@ -1,0 +1,42 @@
+.commandFilter {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.commandFilterItem {
+  position: relative;
+  padding-left: 0;
+}
+
+.commandFilterItem h3 {
+  color: #646464;
+  font-size: 16px;
+  font-weight: 300;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.commandFilterItem span::before {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 8%;
+  height: 1px;
+  background-color: #646464;
+  transition: width 0.3s ease-in-out;
+}
+
+.commandFilterItem:hover span::before {
+  width: 50%;
+}
+
+.commandFilterItem.clicked span::before {
+  width: 50%;
+  background-color: #ffffff;
+}
+
+.commandFilterItem.clicked h3 {
+  color: #ffffff;
+}

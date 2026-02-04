@@ -1,0 +1,425 @@
+/* NewEmployee.module.css */
+
+/* -----------------------------------
+   Styles for Mobile (max-width: 768px)
+-------------------------------------- */
+@media (max-width: 768px) {
+  .newEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .contentNewEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+  }
+
+  .contentContentEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1;
+    width: 100%;
+  }
+
+  /* Common style for label and input container */
+  .singleInputNewEmployee {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: 100%;
+  }
+
+  .singleInputNewEmployee label {
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+    width: fit-content;
+  }
+
+  .singleInputNewEmployee input {
+    width: 100%;
+    height: 43px;
+    border-radius: 100px;
+    background-color: #191919;
+    color: #636363;
+    font-size: 14px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+  }
+
+  /* Styles for the shadcn/ui Select component on Mobile */
+  .selectTrigger {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 43px;
+    border-radius: 100px;
+    background-color: #191919;
+    color: #636363;
+    font-size: 14px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+
+  .selectContent {
+    background-color: #191919;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .selectItem {
+    padding: 10px 20px;
+    font-size: 14px;
+    color: #636363;
+    cursor: pointer;
+  }
+
+  .selectItem:hover {
+    background-color: #2a2a2a;
+  }
+
+  .contentImageUploadEmployee {
+    flex: 1;
+  }
+
+  .newEmployeeForm button {
+    width: 100%;
+    height: 40px;
+    border-radius: 100px;
+    background-color: #534AE1;
+    color: #ffffff;
+    transition: 0.3s ease-in-out;
+    font-size: 16px;
+    text-transform: capitalize;
+    border: none;
+    cursor: pointer;
+  }
+
+  .newEmployeeForm button:hover {
+    background-color: #463dcc;
+  }
+}
+
+/* -----------------------------------
+   Styles for Tablets (min-width: 769px and max-width: 1024px)
+-------------------------------------- */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .newEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .contentNewEmployeeForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 40px;
+    width: fit-content;
+    column-gap: 10px;
+  }
+
+  .contentContentEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1;
+    width: fit-content;
+  }
+
+  .singleInputNewEmployee {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: fit-content;
+  }
+
+  .singleInputNewEmployee label {
+    margin-left: 20px;
+    font-size: 24px;
+    font-weight: 300;
+    color: #ffffff;
+    width: fit-content;
+  }
+
+  .singleInputNewEmployee input {
+    width: 458px;
+    height: 67px;
+    border-radius: 100px;
+    background-color: #191919;
+    color: #636363;
+    font-size: 20px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+  }
+
+  /* Styles for shadcn/ui Select component on Tablets */
+  .selectTrigger {
+    display: flex;
+    align-items: center;
+    width: 458px;
+    height: 67px;
+    border-radius: 100px;
+    background-color: #191919;
+    color: #636363;
+    font-size: 20px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+
+  .selectContent {
+    background-color: #191919;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .selectItem {
+    padding: 12px 20px;
+    font-size: 20px;
+    color: #636363;
+    cursor: pointer;
+  }
+
+  .selectItem:hover {
+    background-color: #2a2a2a;
+  }
+
+  .contentImageUploadEmployee {
+    flex: 1;
+  }
+
+  .newEmployeeForm button {
+    width: 285px;
+    height: 58px;
+    border-radius: 100px;
+    background-color: #534AE1;
+    color: #ffffff;
+    transition: 0.3s ease-in-out;
+    font-size: 24px;
+    text-transform: capitalize;
+    border: none;
+    cursor: pointer;
+  }
+
+  .newEmployeeForm button:hover {
+    background-color: #463dcc;
+  }
+}
+
+/* -----------------------------------
+   Styles for Laptops (min-width: 1025px and max-width: 1440px)
+-------------------------------------- */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .newEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .contentNewEmployeeForm {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+    height: 100%;
+  }
+
+  .contentContentEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1;
+  }
+
+  .singleInputNewEmployee {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .singleInputNewEmployee label {
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+  }
+
+  .singleInputNewEmployee input {
+    width: 361px;
+    height: 43px;
+    border-radius: 100px;
+    background-color: #191919;
+    color: #636363;
+    font-size: 14px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+  }
+
+  /* Styles for shadcn/ui Select component on Laptops */
+  .selectTrigger {
+    display: flex;
+    align-items: center;
+    width: 361px;
+    height: 43px;
+    border-radius: 100px;
+    background-color: #191919;
+    color: #636363;
+    font-size: 14px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+
+  .selectContent {
+    background-color: #191919;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .selectItem {
+    padding: 10px 20px;
+    font-size: 14px;
+    color: #636363;
+    cursor: pointer;
+  }
+
+  .selectItem:hover {
+    background-color: #2a2a2a;
+  }
+
+  .contentImageUploadEmployee {
+    flex: 1;
+  }
+
+  .newEmployeeForm button {
+    width: 218px;
+    height: 40px;
+    border-radius: 100px;
+    background-color: #534AE1;
+    color: #ffffff;
+    transition: 0.3s ease-in-out;
+    font-size: 16px;
+    text-transform: capitalize;
+    border: none;
+    cursor: pointer;
+  }
+
+  .newEmployeeForm button:hover {
+    background-color: #463dcc;
+  }
+}
+
+/* -----------------------------------
+   Styles for Large Screens (min-width: 1441px)
+-------------------------------------- */
+@media (min-width: 1441px) {
+  .newEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .contentNewEmployeeForm {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+    height: 100%;
+  }
+
+  .contentContentEmployeeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1;
+  }
+
+  .singleInputNewEmployee {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .singleInputNewEmployee label {
+    margin-left: 20px;
+    font-size: 24px;
+    font-weight: 300;
+    color: #ffffff;
+  }
+
+    .singleInputNewEmployee input {
+      width: 558px;
+      height: 67px;
+
+      border-radius: 100px;
+      background-color: #191919;
+      color: #636363;
+      font-size: 20px;
+      padding-left: 20px;
+      border: none;
+      outline: none;
+    }
+
+  /* Styles for shadcn/ui Select component on Large Screens */
+  .selectTrigger {
+    display: flex;
+    align-items: center;
+    width: 558px;
+    height: 67px;
+    border-radius: 100px;
+    background-color: #191919;
+    color: #636363;
+    font-size: 20px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+
+  .selectContent {
+    background-color: #191919;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .selectItem {
+    padding: 12px 20px;
+    font-size: 20px;
+    color: #636363;
+    cursor: pointer;
+  }
+
+  .selectItem:hover {
+    background-color: #2a2a2a;
+  }
+
+  .contentImageUploadEmployee {
+    flex: 1;
+  }
+
+  .newEmployeeForm button {
+    width: 285px;
+    height: 58px;
+    border-radius: 100px;
+    background-color: #534AE1;
+    color: #ffffff;
+    transition: 0.3s ease-in-out;
+    font-size: 24px;
+    text-transform: capitalize;
+    border: none;
+    cursor: pointer;
+  }
+
+  .newEmployeeForm button:hover {
+    background-color: #463dcc;
+  }
+}

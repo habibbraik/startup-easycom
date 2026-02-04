@@ -1,0 +1,66 @@
+.productPerformanceByLocation {
+  width: 552px;
+  background-color: #111111;
+  border-radius: 20px;
+  border: none;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.performanceList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.performanceItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.performanceItem span {
+  font-size: 11px;
+  font-weight: 300;
+  color: #adadad;
+}
+
+.progressBar {
+  flex: 1;
+  max-width: 397px;
+  height: 11px;
+  border-radius: 10px;
+  background-color: #1e1e1e;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.seeMore {
+  background-color: #534ae1;
+  border-radius: 100px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 400;
+  border: none;
+  width: 96px;
+  height: 24px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.seeMore:hover {
+  background-color: #473ec9;
+}

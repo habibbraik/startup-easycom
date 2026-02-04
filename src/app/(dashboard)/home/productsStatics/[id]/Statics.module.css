@@ -1,0 +1,297 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .parentStatics{
+        background-color: #050505;
+        padding: 20px 20px;
+        min-height: calc(100vh - 80px);
+        margin: auto;
+    }
+
+    .staticsHeader{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 10px;
+    }
+    
+    .imgArrowHeaderStatics{
+        height: 50px;
+        width: 50px;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background-color: #111111;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .imgArrowHeaderStatics:hover{
+        background-color: #515151;
+    }
+    
+    .staticsHeader h1{
+        font-size: 24px;
+        font-weight: 500;
+        color: #ffffff;
+    }
+
+    
+    .phoneStaticsSize{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .parentContentPhoneStaticsSize{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .contentPhoneStaticsSize{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .statics,
+    .tabletStaticsSize{
+        display: none;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .parentStatics{
+        background-color: #050505;
+        padding: 20px 20px;
+        min-height: calc(100vh - 80px);
+        margin: auto;
+    }
+
+    .staticsHeader{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 10px;
+    }
+    
+    .imgArrowHeaderStatics{
+        height: 50px;
+        width: 50px;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background-color: #111111;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .imgArrowHeaderStatics:hover{
+        background-color: #515151;
+    }
+    
+    .staticsHeader h1{
+        font-size: 40px;
+        font-weight: 500;
+        color: #ffffff;
+    }
+
+    
+    .tabletStaticsSize{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+    }
+    
+    .contentTabletStaticsSize{
+        display: flex;
+        align-items: stretch;
+        gap: 30px;
+    }
+    
+    .dividedContentTabletStaticsSize{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .statics,
+    .phoneStaticsSize{
+        display: none;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .statics{
+        background-color: #050505;
+        padding: 10px 20px;
+        min-height: calc(100vh - 80px);
+        min-width: 100vw;
+    }
+    
+    .staticsHeader{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .imgArrowHeaderStatics{
+        height: 50px;
+        width: 50px;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background-color: #111111;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .imgArrowHeaderStatics:hover{
+        background-color: #515151;
+    }
+    
+    .staticsHeader h1{
+        font-size: 40px;
+        font-weight: 500;
+        color: #ffffff;
+    }
+    
+    .contentStatics{
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .staticsWithPercentage{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .staticsSignalRows{
+        flex: 1;
+        display: flex;
+        align-items: stretch;
+        gap: 8px;
+        height: 100%;
+    }
+    
+    .leftStatics{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .leftTopStatics{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .rightStatics{
+        display: flex;
+        align-items: stretch;
+        gap: 8px;
+        flex: 1;
+    }
+
+    .tabletStaticsSize,
+    .phoneStaticsSize{
+        display: none;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .statics{
+        background-color: #050505;
+        padding: 10px 20px;
+        min-height: calc(100vh - 80px);
+        min-width: 100vw;
+    }
+    
+    .staticsHeader{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .imgArrowHeaderStatics{
+        height: 50px;
+        width: 50px;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background-color: #111111;
+        cursor: pointer;
+        transition: .3s ease-in-out;
+    }
+    
+    .imgArrowHeaderStatics:hover{
+        background-color: #515151;
+    }
+    
+    .staticsHeader h1{
+        font-size: 40px;
+        font-weight: 500;
+        color: #ffffff;
+    }
+    
+    .contentStatics{
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .staticsWithPercentage{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .staticsSignalRows{
+        flex: 1;
+        display: flex;
+        align-items: stretch;
+        gap: 8px;
+        height: 100%;
+    }
+    
+    .leftStatics{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .leftTopStatics{
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .rightStatics{
+        display: flex;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .phoneStaticsSize,
+    .tabletStaticsSize{
+        display: none;
+    }
+}

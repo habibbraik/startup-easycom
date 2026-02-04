@@ -1,0 +1,143 @@
+.dateFilterProperties{
+    position: absolute;
+    right: 0;
+    top: -15;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #171B1E;
+    border-radius: 20px;
+    padding: 20px;
+    width: 281px;
+    user-select: none;
+}
+
+.dateFilterHeader{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dateFilterHeader h3{
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #ffffff;
+}
+
+.dateDetailFilter{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dateChoosingFilter{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dateChoosingFilter h4{
+    font-size: 18px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ffffff;
+}
+
+.dateChoosingFilter .inputChoosingFilter{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.inputChoosingFilter .horizontalChoosing{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.horizontalChoosing.monthsChoosing{
+    width: 50px;
+}
+
+.horizontalChoosing span{
+    text-align: center;
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #ABABAB;
+    width: 100%;
+    margin: auto;
+}
+
+.horizontalChoosing .arrowChoosing{
+    background-color: #323A41;
+    height: 23.45px;
+    width: 23.45px;
+    transition: .2s ease-in-out;
+    border-radius: 100%;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.horizontalChoosing .arrowChoosing:hover{
+    background-color: #444a50;
+}
+
+.inputChoosingFilter span{
+    text-align: center;
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #ABABAB;
+}
+
+.arrowChoosing.maxValue{
+    background-color: #252C30;
+    color: #545454bc;
+    cursor: auto;
+}
+
+.arrowChoosing.maxValue:hover{
+    background-color: #252C30;
+}
+
+
+
+@keyframes moveUp {
+    0% {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes moveDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.animatedValue {
+    display: inline-block;
+    position: relative;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.moveUp {
+    animation: moveUp 0.3s ease-in-out;
+}
+
+.moveDown {
+    animation: moveDown 0.3s ease-in-out;
+}

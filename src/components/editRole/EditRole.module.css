@@ -1,0 +1,569 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    /* Task Role Container */
+    .task-role {
+        background: #000;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nRoleTitle{
+        font-size: 16px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+        margin-left: 20px;
+        margin-bottom: 5px;
+    }
+
+    .task-role-header input{
+        height: 43px;
+        width: 100%;
+        border-radius: 100px;
+        border: none;
+        background-color: #191919;
+        color: #636363;
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: 300;
+    }
+
+    /* Title */
+    .tRoleTitle {
+        font-size: 16px;
+        font-weight: 300;
+        margin-bottom: 10px;
+        margin-left: 20px;
+    }
+
+    /* Grid Layout */
+    .task-grid {
+        width: 100%;
+    }
+
+
+    .task-grid-collection,
+    .task-grid-collection-bigScreen{
+        display: none;
+    }
+
+    .task-grid-collection-phoneScreen{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        background-color: #101010;
+        border-radius: 20px;
+        padding: 20px;
+        width: 100%;
+    }
+
+    .task-role-middle h2{
+        font-size: 16px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+
+    /* Task Item */
+    .task-item {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .task-item span{
+        flex: 1;
+        font-size: 16px;
+        font-weight: 300;
+        color: #8B8B8B;
+        text-transform: capitalize;
+    }
+
+    /* Toggle Button */
+    .toggle-btn {
+        width: 39px;
+        height: 18px;
+        background-color: #3B3B3B;
+        border-radius: 50px;
+        position: relative;
+        cursor: pointer;
+        transition: background-color 0.3s ease-in-out;
+        border: none;
+    }
+
+    /* Toggle Thumb */
+    .toggle-thumb {
+        width: 19px;
+        height: 19px;
+        background-color: #6A6A6A;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 2px;
+        transform: translateY(-50%);
+        transition: left 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    }
+
+    .toggle-thumb.active{
+        background-color: #ffffff;
+    }
+
+    /* Active State */
+    .toggle-btn.active {
+        background: #534AE1;
+    }
+
+    .toggle-btn.active .toggle-thumb {
+        left: 22px;
+    }
+
+
+    .createTeamButton{
+        width: 100%;
+        height: 40px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        text-transform: capitalize;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: 500;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    /* Task Role Container */
+    .task-role {
+        background: #000;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nRoleTitle{
+        font-size: 24px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+        margin-left: 20px;
+        margin-bottom: 5px;
+    }
+
+    .task-role-header input{
+        height: 67px;
+        width: 467px;
+        border-radius: 100px;
+        border: none;
+        background-color: #191919;
+        color: #636363;
+        padding: 10px 20px;
+        font-size: 20px;
+        font-weight: 300;
+    }
+
+    /* Title */
+    .tRoleTitle {
+        font-size: 16px;
+        font-weight: 300;
+        margin-bottom: 10px;
+        margin-left: 20px;
+    }
+
+    /* Grid Layout */
+    .task-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+
+    .task-grid-collection,
+    .task-grid-collection-phoneScreen{
+        display: none;
+    }
+
+    .task-grid-collection-bigScreen{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        background-color: #101010;
+        border-radius: 20px;
+        padding: 20px;
+        width: 100%;
+    }
+
+    .task-role-middle h2{
+        font-size: 24px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+
+    /* Task Item */
+    .task-item {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .task-item span{
+        flex: 1;
+        font-size: 22px;
+        font-weight: 300;
+        color: #8B8B8B;
+        text-transform: capitalize;
+    }
+
+    /* Toggle Button */
+    .toggle-btn {
+        width: 48px;
+        height: 22px;
+        background-color: #3B3B3B;
+        border-radius: 50px;
+        position: relative;
+        cursor: pointer;
+        transition: background-color 0.3s ease-in-out;
+        border: none;
+    }
+
+    /* Toggle Thumb */
+    .toggle-thumb {
+        width: 19px;
+        height: 19px;
+        background-color: #6A6A6A;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 2px;
+        transform: translateY(-50%);
+        transition: left 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    }
+
+    .toggle-thumb.active{
+        background-color: #ffffff;
+    }
+
+    /* Active State */
+    .toggle-btn.active {
+        background: #534AE1;
+    }
+
+    .toggle-btn.active .toggle-thumb {
+        left: 28px;
+    }
+
+
+    .createTeamButton{
+        width: 285px;
+        height: 58px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        text-transform: capitalize;
+        cursor: pointer;
+        font-size: 24px;
+        font-weight: 500;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    /* Task Role Container */
+    .task-role {
+        background: #000;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nRoleTitle{
+        font-size: 16px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+        margin-left: 20px;
+        margin-bottom: 5px;
+    }
+
+    .task-role-header input{
+        height: 43px;
+        width: 361px;
+        border-radius: 100px;
+        border: none;
+        background-color: #191919;
+        color: #636363;
+        padding: 10px 20px;
+        font-size: 14px;
+        font-weight: 300;
+    }
+
+    /* Title */
+    .tRoleTitle {
+        font-size: 16px;
+        font-weight: 300;
+        margin-bottom: 10px;
+        margin-left: 20px;
+    }
+
+    /* Grid Layout */
+    .task-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+    }
+
+
+    .task-grid-collection{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        background-color: #101010;
+        border-radius: 20px;
+        padding: 20px;
+    }
+
+    .task-grid-collection-bigScreen,
+    .task-grid-collection-phoneScreen{
+        display: none;
+    }
+
+    .task-role-middle h2{
+        font-size: 16px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+
+    /* Task Item */
+    .task-item {
+        display: flex;
+        align-items: center;
+    }
+
+    .task-item span{
+        flex: 1;
+        font-size: 14px;
+        font-weight: 300;
+        color: #8B8B8B;
+        text-transform: capitalize;
+    }
+
+    /* Toggle Button */
+    .toggle-btn {
+        width: 39px;
+        height: 18px;
+        background-color: #3B3B3B;
+        border-radius: 50px;
+        position: relative;
+        cursor: pointer;
+        transition: background-color 0.3s ease-in-out;
+        border: none;
+    }
+
+    /* Toggle Thumb */
+    .toggle-thumb {
+        width: 16px;
+        height: 16px;
+        background-color: #6A6A6A;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 2px;
+        transform: translateY(-50%);
+        transition: left 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    }
+
+    .toggle-thumb.active{
+        background-color: #ffffff;
+    }
+
+    /* Active State */
+    .toggle-btn.active {
+        background: #534AE1;
+    }
+
+    .toggle-btn.active .toggle-thumb {
+        left: 22px;
+    }
+
+
+    .createTeamButton{
+        width: 218px;
+        height: 40px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        text-transform: capitalize;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .createTeamButton:hover{
+        background-color: #4940d0;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    /* Task Role Container */
+    .task-role {
+        background: #000;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .nRoleTitle{
+        font-size: 24px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+        margin-left: 20px;
+        margin-bottom: 5px;
+    }
+
+    .task-role-header input{
+        height: 67px;
+        width: 558px;
+        border-radius: 100px;
+        border: none;
+        background-color: #191919;
+        color: #636363;
+        padding: 10px 20px;
+        font-size: 20px;
+        font-weight: 300;
+    }
+
+    /* Title */
+    .tRoleTitle {
+        font-size: 16px;
+        font-weight: 300;
+        margin-bottom: 10px;
+        margin-left: 20px;
+    }
+
+    /* Grid Layout */
+    .task-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+    }
+
+
+    .task-grid-collection,
+    .task-grid-collection-phoneScreen{
+        display: none;
+    }
+
+    .task-grid-collection-bigScreen{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        background-color: #101010;
+        border-radius: 20px;
+        padding: 20px;
+        width: 100%;
+    }
+
+    .task-role-middle h2{
+        font-size: 24px;
+        font-weight: 300;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+
+    /* Task Item */
+    .task-item {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .task-item span{
+        flex: 1;
+        font-size: 22px;
+        font-weight: 300;
+        color: #8B8B8B;
+        text-transform: capitalize;
+    }
+
+    /* Toggle Button */
+    .toggle-btn {
+        width: 48px;
+        height: 22px;
+        background-color: #3B3B3B;
+        border-radius: 50px;
+        position: relative;
+        cursor: pointer;
+        transition: background-color 0.3s ease-in-out;
+        border: none;
+    }
+
+    /* Toggle Thumb */
+    .toggle-thumb {
+        width: 19px;
+        height: 19px;
+        background-color: #6A6A6A;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 2px;
+        transform: translateY(-50%);
+        transition: left 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    }
+
+    .toggle-thumb.active{
+        background-color: #ffffff;
+    }
+
+    /* Active State */
+    .toggle-btn.active {
+        background: #534AE1;
+    }
+
+    .toggle-btn.active .toggle-thumb {
+        left: 28px;
+    }
+
+
+    .createTeamButton{
+        width: 285px;
+        height: 58px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        text-transform: capitalize;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+        font-size: 24px;
+        font-weight: 500;
+    }
+
+    .createTeamButton:hover{
+        background-color: #4940d0;
+    }
+}

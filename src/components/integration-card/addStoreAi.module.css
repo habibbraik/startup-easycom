@@ -1,0 +1,349 @@
+.addStoreAi {
+  width: 100%;
+  background: black;
+  padding:20px;
+}
+
+.addStoreAi form {
+  width: 100%;
+}
+
+.headerFormAddStore {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerFormAddStore h1 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.headerFormAddStore button {
+  padding: 10px 30px;
+  border-radius: 100px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #534ae1;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.headerFormAddStore button:hover {
+  background-color: #463dc3;
+}
+
+.contentFormStoreAi {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+}
+
+.oppositeFieldsInputs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.twoColumnInputs {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+}
+
+.nameOfStore {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+.nameOfStore label {
+  font-size: 16px;
+  font-weight: 400;
+  margin-left: 20px;
+  color: #ffffff;
+}
+
+.nameOfStore #storeInputsField {
+  width: 100%;
+  border-radius: 30px;
+  height: 50px;
+  background-color: #101010;
+  font-size: 13px;
+  font-weight: 300;
+  color: #919191;
+}
+
+.nameOfStore textarea {
+  background-color: #101010;
+  border-radius: 30px;
+  border: none;
+  color: #919191;
+  font-size: 13px;
+  font-weight: 300;
+  resize: none;
+  width: 100%;
+  padding: 20px 15px;
+  outline: none;
+  scrollbar-width: thin;
+  scrollbar-color: #919191 transparent;
+}
+
+.nameOfStore #policiesSpecificField {
+  height: 214px;
+}
+
+.nameOfStore #storeUniqueness,
+.nameOfStore #businessActivity {
+  height: 135px;
+}
+
+.oppositeFieldsInputsSocialMedia {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+}
+
+.oppositeFieldsInputsSocialMedia h3 {
+  font-size: 16px;
+  font-weight: 400;
+  margin-left: 20px;
+  color: #ffffff;
+}
+
+.socialMediaConnectAccounts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.socialMediaConnectionAccount {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #101010;
+  padding: 10px;
+  border-radius: 30px;
+  border: none;
+}
+
+.socialMediaConnectionAccount h3 {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 300;
+  color: #ffffff;
+}
+
+.socialMediaConnectionAccount button {
+  padding: 8px 15px;
+  font-size: 14px;
+  font-weight: 300;
+  color: #ffffff;
+  background-color: #534ae1;
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.socialMediaConnectionAccount button:hover {
+  background-color: #433bbd;
+}
+
+.addAutomationFieldStore {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.contentAutomation {
+  width: 100%;
+}
+
+.contentSingleAutomation {
+  background-color: #101010;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.singleHeaderAutomation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.singleHeaderAutomation p {
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: #d7d7d7;
+}
+
+.singleHeaderAutomation span {
+  font-size: 13px;
+  font-weight: 500;
+  color: #626262;
+}
+
+.singleMiddleAutomation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.singleMiddleAutomation span {
+  height: 35px;
+  width: 107px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  background-color: #181818;
+  color: #d2d2d2;
+  font-size: 12px;
+}
+
+.singleBottomAutomation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.singleBottomAutomation span {
+  padding: 8px 20px;
+  font-size: 12px;
+  color: #888888;
+  border: 2px dashed #888888;
+  border-radius: 30px;
+}
+
+.automationSelectedEmpty {
+  height: 135px;
+  width: 100%;
+  border-radius: 20px;
+  border: 3px dashed #5d5d5d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.automationSelectedEmpty:hover {
+  background-color: #1010105f;
+}
+
+.automationSelectedEmpty img {
+  height: 34px;
+  width: 34px;
+  object-fit: cover;
+}
+
+.automationSelectedEmpty h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #5d5d5d;
+}
+
+.deliveryPricesStore {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.deliveryPricesStore h3 {
+  font-size: 16px;
+  font-weight: 400;
+  margin-left: 20px;
+  color: #ffffff;
+}
+
+.contentDeliveryPrices {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.singleCityDeliveryPrice {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.singleCityDeliveryPrice h3 {
+  font-size: 15px;
+  font-weight: 400;
+  margin-left: 10px;
+  color: #9d9d9d;
+  text-transform: capitalize;
+}
+
+.boxPriceDelivery {
+  background-color: #101010;
+  height: 100px;
+  width: 190px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.locationPriceDelivery {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.locationPriceDelivery h3 {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 400;
+  color: #9d9d9d;
+}
+
+.locationPriceDelivery #deliveryPriceInput {
+  height: 33px;
+  width: 78px;
+  text-align: center;
+  border-radius: 10px;
+  border: none;
+  background-color: #1f1f1f;
+  color: #585858;
+  font-size: 13px;
+  padding: 2px;
+}
+
+/* For Chrome, Safari, Edge, and Opera */
+:global(input[type="number"]::-webkit-outer-spin-button),
+:global(input[type="number"]::-webkit-inner-spin-button) {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+:global(input[type="number"]) {
+  -moz-appearance: textfield;
+}

@@ -1,0 +1,38 @@
+
+.productsAiCom{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.productsAiComAllCards{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .productsAiComAllCards{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+}
+
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .productsAiComAllCards{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+

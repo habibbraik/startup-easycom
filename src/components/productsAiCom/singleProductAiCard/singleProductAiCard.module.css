@@ -1,0 +1,269 @@
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .singleProductAiCard{
+        height: 524px;
+        width: 418px;
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 15px 5px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .singleProductAiCard img{
+        height: 45%;
+        width: 100%;
+        background-color: #4f4f4f;
+        border-radius: 20px;
+        border: none;
+        object-fit: cover;
+        overflow: hidden;
+    }
+    
+    .infSingleProductAiCard{
+        flex: 1;
+        padding: 0 10px;
+    }
+    
+    .infSingleProductAiCard h3{
+        font-size: 24px;
+        font-weight: 400;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+    
+    .infSingleProductAiCard p{
+        margin-top: 20px;
+        font-size: 15px;
+        color: #C3C3C3;
+        font-weight: 200;
+        line-height: 1.4;
+    }
+    
+    .singleProductAiCard a{
+        width: 100%;
+        height: 50px;
+        border-radius: 20px;
+    }
+    
+    .singleProductAiCard a button{
+        height: 100%;
+        width: 100%;
+        border-radius: 20px;
+        background-color: #5C54CF;
+        color: #ffffff;
+        font-size: 22px;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+    }
+    
+    .singleProductAiCard a button:hover{
+        background-color: #4640a3;
+    }
+}
+
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .singleProductAiCard{
+        height: 300px;
+        width: 250px;
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 5px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .singleProductAiCard img{
+        height: 128px;
+        width: 100%;
+        background-color: #4f4f4f;
+        border-radius: 20px;
+        border: none;
+        object-fit: cover;
+        overflow: hidden;
+    }
+    
+    .infSingleProductAiCard{
+        flex: 1;
+        padding: 0 10px;
+    }
+    
+    .infSingleProductAiCard h3{
+        font-size: 16px;
+        font-weight: 400;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+    
+    .infSingleProductAiCard p{
+        margin-top: 10px;
+        font-size: 10px;
+        color: #C3C3C3;
+        font-weight: 200;
+        line-height: 1.4;
+    }
+    
+    .singleProductAiCard a{
+        width: 100%;
+        height: 40px;
+        border-radius: 20px;
+    }
+    
+    .singleProductAiCard a button{
+        height: 100%;
+        width: 100%;
+        border-radius: 20px;
+        background-color: #5C54CF;
+        color: #ffffff;
+        font-size: 16px;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+    }
+    
+    .singleProductAiCard a button:hover{
+        background-color: #4640a3;
+    }
+    
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .singleProductAiCard{
+        height: 520px;
+        width: 370px;
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 10px 5px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .singleProductAiCard img{
+        height: 45%;
+        width: 100%;
+        background-color: #4f4f4f;
+        border-radius: 20px;
+        border: none;
+        object-fit: cover;
+        overflow: hidden;
+    }
+    
+    .infSingleProductAiCard{
+        flex: 1;
+        padding: 0 10px;
+    }
+    
+    .infSingleProductAiCard h3{
+        font-size: 16px;
+        font-weight: 400;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+    
+    .infSingleProductAiCard p{
+        margin-top: 20px;
+        font-size: 10px;
+        color: #C3C3C3;
+        font-weight: 200;
+        line-height: 1.4;
+    }
+    
+    .singleProductAiCard a{
+        width: 100%;
+        height: 51px;
+        border-radius: 20px;
+    }
+    
+    .singleProductAiCard a button{
+        height: 100%;
+        width: 100%;
+        border-radius: 20px;
+        background-color: #5C54CF;
+        color: #ffffff;
+        font-size: 22px;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+    }
+    
+    .singleProductAiCard a button:hover{
+        background-color: #4640a3;
+    }
+}
+
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .singleProductAiCard{
+        height: 420px;
+        width: 350px;
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 10px 5px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .singleProductAiCard img{
+        height: 45%;
+        width: 100%;
+        background-color: #4f4f4f;
+        border-radius: 20px;
+        border: none;
+        object-fit: cover;
+        overflow: hidden;
+    }
+
+    .infSingleProductAiCard{
+        flex: 1;
+        padding: 0 10px;
+    }
+
+    .infSingleProductAiCard h3{
+        font-size: 16px;
+        font-weight: 400;
+        color: #ffffff;
+        text-transform: capitalize;
+    }
+
+    .infSingleProductAiCard p{
+        margin-top: 20px;
+        font-size: 10px;
+        color: #C3C3C3;
+        font-weight: 200;
+        line-height: 1.4;
+    }
+
+    .singleProductAiCard a{
+        width: 100%;
+        height: 60px;
+        border-radius: 20px;
+    }
+
+    .singleProductAiCard a button{
+        height: 100%;
+        width: 100%;
+        border-radius: 20px;
+        background-color: #5C54CF;
+        color: #ffffff;
+        font-size: 16px;
+        border: none;
+        transition: .2s ease-in-out;
+        cursor: pointer;
+    }
+
+    .singleProductAiCard a button:hover{
+        background-color: #4640a3;
+    }
+}

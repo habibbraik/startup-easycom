@@ -1,0 +1,534 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+  .cTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: white;
+  }
+
+  .nameOfTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .nameOfTeam label{
+    padding-left: 20px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+  }
+
+  .nameOfTeam input{
+    height: 43px;
+    width: 100%;
+    border-radius: 100px;
+    background-color: #191919;
+    font-size: 14px;
+    font-weight: 300;
+    color: #ADADAD;
+  }
+
+  .roleLocation{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .roleLocation a{
+    text-decoration: none;
+  }
+
+  .addedRole{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .addedRole label{
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    padding-left: 20px;
+  }
+
+  .roleAddedInput{
+    width: 100%;
+    height: 43px;
+    background-color: #191919;
+    border-radius: 100px;
+    border: none;
+    display: flex;
+    align-items: center;
+    padding: 10px 3px 10px 20px;
+    user-select: none;
+  }
+
+  .roleAddedInput h3{
+    flex: 1;
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .roleAddedInput span{
+    height: 37px;
+    width: 37px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #222222;
+    cursor: pointer;
+  }
+
+  .addRole{
+    width: 100%;
+    height: 43px;
+    border-radius: 100px;
+    border: 2px dashed #858585 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .addRole:hover{
+    background-color: #ffffff07;
+  }
+
+  .addRole h3{
+    font-size: 16px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .cTeam button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 100px;
+    border: none;
+    background-color: #534AE1;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    color: white;
+    padding: 0 40px;
+  }
+
+  .nameOfTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .nameOfTeam label{
+    padding-left: 20px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+  }
+
+  .nameOfTeam input{
+    height: 43px;
+    width: 361px;
+    border-radius: 100px;
+    background-color: #191919;
+    font-size: 14px;
+    font-weight: 300;
+    color: #ADADAD;
+  }
+
+  .roleLocation{
+    display: flex;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .roleLocation a{
+    text-decoration: none;
+  }
+
+  .addedRole{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .addedRole label{
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    padding-left: 20px;
+  }
+
+  .roleAddedInput{
+    width: 361px;
+    height: 43px;
+    background-color: #191919;
+    border-radius: 100px;
+    border: none;
+    display: flex;
+    align-items: center;
+    padding: 10px 3px 10px 20px;
+    user-select: none;
+  }
+
+  .roleAddedInput h3{
+    flex: 1;
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .roleAddedInput span{
+    height: 37px;
+    width: 37px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #222222;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .roleAddedInput span:hover{
+    background-color: #2a2a2a;
+  }
+
+  .addRole{
+    width: 361px;
+    height: 43px;
+    border-radius: 100px;
+    border: 2px dashed #858585 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .addRole:hover{
+    background-color: #ffffff07;
+  }
+
+  .addRole h3{
+    font-size: 16px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .cTeam button{
+    width: 218px;
+    padding: 10px;
+    border-radius: 100px;
+    border: none;
+    background-color: #534AE1;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .cTeam button:hover{
+    background-color: #453cc2;
+  }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .cTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: white;
+  }
+
+  .nameOfTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .nameOfTeam label{
+    padding-left: 20px;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+  }
+
+  .nameOfTeam input{
+    height: 43px;
+    width: 361px;
+    border-radius: 100px;
+    background-color: #191919;
+    font-size: 14px;
+    font-weight: 300;
+    color: #ADADAD;
+  }
+
+  .roleLocation{
+    display: flex;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .roleLocation a{
+    text-decoration: none;
+  }
+
+  .addedRole{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .addedRole label{
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    padding-left: 20px;
+  }
+
+  .roleAddedInput{
+    width: 361px;
+    height: 43px;
+    background-color: #191919;
+    border-radius: 100px;
+    border: none;
+    display: flex;
+    align-items: center;
+    padding: 10px 3px 10px 20px;
+    user-select: none;
+  }
+
+  .roleAddedInput h3{
+    flex: 1;
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .roleAddedInput span{
+    height: 37px;
+    width: 37px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #222222;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .roleAddedInput span:hover{
+    background-color: #2a2a2a;
+  }
+
+  .addRole{
+    width: 361px;
+    height: 43px;
+    border-radius: 100px;
+    border: 2px dashed #858585 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .addRole:hover{
+    background-color: #ffffff07;
+  }
+
+  .addRole h3{
+    font-size: 16px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .cTeam button{
+    width: 218px;
+    padding: 10px;
+    border-radius: 100px;
+    border: none;
+    background-color: #534AE1;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .cTeam button:hover{
+    background-color: #453cc2;
+  }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+  .cTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    color: white;
+  }
+
+  .nameOfTeam{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .nameOfTeam label{
+    padding-left: 20px;
+    text-transform: capitalize;
+    font-size: 24px;
+    font-weight: 400;
+    color: #ffffff;
+  }
+
+  .nameOfTeam input{
+    height: 67px;
+    width: 558px;
+    border-radius: 100px;
+    background-color: #191919;
+    font-size: 20px;
+    font-weight: 300;
+    color: #ADADAD;
+  }
+
+  .roleLocation{
+    display: flex;
+    align-items: end;
+    gap: 30px;
+  }
+
+  .roleLocation a{
+    text-decoration: none;
+  }
+
+  .addedRole{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .addedRole label{
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    padding-left: 20px;
+  }
+
+  .roleAddedInput{
+    width: 558px;
+    height: 67px;
+    background-color: #191919;
+    border-radius: 100px;
+    border: none;
+    display: flex;
+    align-items: center;
+    padding: 10px 3px 10px 20px;
+    user-select: none;
+  }
+
+  .roleAddedInput h3{
+    flex: 1;
+    font-size: 20px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .roleAddedInput span{
+    height: 59px;
+    width: 59px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #222222;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .roleAddedInput span:hover{
+    background-color: #2a2a2a;
+  }
+
+  .addRole{
+    width: 558px;
+    height: 67px;
+    border-radius: 100px;
+    border: 2px dashed #858585 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .addRole:hover{
+    background-color: #ffffff07;
+  }
+
+  .addRole h3{
+    font-size: 20px;
+    font-weight: 300;
+    text-transform: capitalize;
+    color: #ADADAD;
+  }
+
+  .cTeam button{
+    width: 285px;
+    padding: 10px;
+    border-radius: 100px;
+    border: none;
+    background-color: #534AE1;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .cTeam button:hover{
+    background-color: #453cc2;
+  }
+}
+/* In cTeam.module.css */
+.input {
+    height: 43px;
+    width: 100%;
+    border-radius: 100px;
+    background-color: #191919;
+    font-size: 14px;
+    font-weight: 300;
+    color: #ADADAD;
+  }
+
+

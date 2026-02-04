@@ -1,0 +1,102 @@
+.searchCommandFilter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.searchCommandFilter input {
+  width: 355px;
+  height: 36px;
+  border-radius: 40px;
+  padding: 10px 20px;
+  background-color: #121416;
+  font-size: 16px;
+  color: #7e7e7f;
+  font-weight: 300;
+  border: none;
+  outline: none;
+}
+
+/* Date Filter Command */
+.dateFilterCommand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dateRelativeFilter {
+  position: relative;
+}
+
+.dateFilter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 40px;
+  background-color: #121416;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.dateFilter:hover {
+  background-color: #1f2225;
+}
+
+.dateFilter p {
+  color: #7e7e7f;
+  font-size: 12px;
+  font-weight: 300;
+  text-transform: capitalize;
+}
+
+.dateFilter span {
+  color: #ffffff;
+}
+
+/* Button Relative Filter */
+.buttonRelativeFilter {
+  position: relative;
+}
+
+.dateFilterCommand button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background-color: #534ae1;
+  color: #ffffff;
+  border-radius: 40px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  font-size: 13px;
+}
+
+.dateFilterCommand button:hover {
+  background-color: #4138bb;
+}
+
+.dateFilterCommand button img {
+  height: 7px;
+  width: 14px;
+}
+
+/* Filter / Date Properties Visibility */
+.hideFilterProperties,
+.hideDateFilter {
+  opacity: 0;
+  transform: translateY(-20px);
+  pointer-events: none;
+}
+
+.showFilterProperties,
+.showDateFilter {
+  pointer-events: auto;
+  opacity: 1;
+  transform: translateY(10px);
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out, visibility 0.3s;
+}
+
+/* يمكنك إضافة أنماط استجابة (responsive) إضافية هنا إن رغبت */

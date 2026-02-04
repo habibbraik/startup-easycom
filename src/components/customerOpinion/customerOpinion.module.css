@@ -1,0 +1,61 @@
+.customerOpinion {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: #191919;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.headerCustomerContent {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.headerCustomerContent img {
+  height: 36px;
+  width: 36px;
+  border: none;
+  border-radius: 50%;
+  background-color: #C3C3C3;
+}
+
+.userPersonnelInformationCustomer {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.userPersonnelInformationCustomer h3 {
+  font-size: 12px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.userPersonnelInformationCustomer span {
+  font-size: 8px;
+  font-weight: 500;
+  color: #909090;
+}
+
+.customerOpinion p {
+  font-size: 10px;
+  font-weight: 500;
+  color: #C3C3C3;
+  line-height: 1.5;
+}
+
+.customersNormalScreen {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.customersBigScreen {
+  display: none; /* This will be overridden by the media queries in CustomerRating */
+}
+
+/* You might want to handle the display logic for customersNormalScreen and customersBigScreen
+   within the CustomerRating component or using a library like react-responsive for more
+   dynamic behavior based on screen size in Next.js. */

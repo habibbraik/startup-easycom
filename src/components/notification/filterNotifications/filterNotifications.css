@@ -1,0 +1,31 @@
+.filterNotifications{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filterNotificationBtn{
+    user-select: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+    text-transform: capitalize;
+    padding: 10px 30px;
+    border-radius: 100px;
+    background-color: #111111;
+    transition: .2s ease-in-out;
+    border: none;
+    cursor: pointer;
+}
+
+.filterNotificationBtn:hover{
+    background-color: #1f1f1f;
+}
+
+.filterNotificationBtn.active{
+    background-color: #534AE1;
+}
+
+.filterNotificationBtn.active:hover{
+    background-color: #4b42cd;
+}

@@ -1,0 +1,108 @@
+.notification {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #08090A;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .notificationDetails {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .notificationDetails h1 {
+    position: relative;
+    width: fit-content;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    text-transform: capitalize;
+  }
+
+  .notificationDetails h1::before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    height: 1px;
+    width: 50%;
+    background-color: white;
+  }
+
+  .notificationDetails p {
+    font-size: 11px;
+    font-weight: 300;
+    color: #9C9C9C;
+  }
+
+  .notificationBtns {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .icons-action-button,
+  .notification-action-button {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .icons-action-button button,
+  .notification-action-button button {
+    height: 27px;
+  }
+
+  .icons-action-button button {
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  .notification-action-button button {
+    padding: 3px 10px;
+    font-size: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+  }
+
+  #favorNotification,
+  #createdAtNotification {
+    background-color: #0C0F12;
+    color: #6D7880;
+  }
+
+  #createdAtNotification {
+    cursor: auto;
+  }
+
+  #favorNotification:hover {
+    background-color: #0a0d0f;
+  }
+
+  #deleteNotification {
+    background-color: #15191C;
+  }
+
+  #deleteNotification:hover {
+    background-color: #111417;
+  }
+
+  #viewMoreNotification {
+    background-color: #534AE1;
+    color: #ffffff;
+  }
+
+  #viewMoreNotification:hover {
+    background-color: #443bc0;
+  }

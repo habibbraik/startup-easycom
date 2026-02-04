@@ -1,0 +1,32 @@
+.productPerformanceByTargetGroup{
+    background-color: #111111;
+    border-radius: 20px;
+    width: 552px;
+    height: 258px;
+    padding: 15px;
+}
+
+.productPerformanceByTargetGroup .chartTitle{
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.productPerformanceByTargetGroup .stats{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 10px 0;
+}
+
+.productPerformanceByTargetGroup .stats span{
+    font-size: 10px;
+    font-weight: 200;
+    color: #C3C3C3;
+}
+
+.productPerformanceByTargetGroup .stats span b{
+    font-size: 10px;
+    font-weight: 200;
+    color: #ABA6F8;
+}

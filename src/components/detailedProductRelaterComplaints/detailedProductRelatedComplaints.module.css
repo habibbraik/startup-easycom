@@ -1,0 +1,214 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .detailedProductRelatedComplaints{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .singleDetailsRelatedProduct{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        background-color: #111111;
+        padding: 20px;
+        border-radius: 20px;
+        min-height: 100%;
+        flex: 1;
+    }
+    
+    .headerSingleDetailsRelatedProduct{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .circleEachItemDetail{
+        height: 15px;
+        width: 15px;
+        border-radius: 100%;
+        border: none;
+    }
+    
+    .headerSingleDetailsRelatedProduct h1{
+        font-size: 16px;
+        font-weight: 500;
+        color: #EDEDED;
+        text-transform: capitalize;
+    }
+    
+    .singleDetailsRelatedProduct h5{
+        font-size: 14px;
+        font-weight: 300;
+        color: #ABA6F8;
+    }
+    
+    .singleDetailsRelatedProduct p{
+        font-size: 13px;
+        font-weight: 300;
+        color: #C5C5C5;
+        line-height: 1.7;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .detailedProductRelatedComplaints{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    
+    .singleDetailsRelatedProduct{
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        background-color: #111111;
+        padding: 20px;
+        border-radius: 20px;
+        min-height: 100%;
+        flex: 1;
+    }
+    
+    .headerSingleDetailsRelatedProduct{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .circleEachItemDetail{
+        height: 20px;
+        width: 20px;
+        border-radius: 100%;
+        border: none;
+    }
+    
+    .headerSingleDetailsRelatedProduct h1{
+        font-size: 24px;
+        font-weight: 500;
+        color: #EDEDED;
+        text-transform: capitalize;
+    }
+    
+    .singleDetailsRelatedProduct h5{
+        font-size: 19px;
+        font-weight: 300;
+        color: #ABA6F8;
+    }
+    
+    .singleDetailsRelatedProduct p{
+        font-size: 19px;
+        font-weight: 300;
+        color: #C5C5C5;
+        line-height: 1.7;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .detailedProductRelatedComplaints{
+        display: flex;
+        align-items: stretch;
+        gap: 10px;
+    }
+    
+    
+    .singleDetailsRelatedProduct{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        background-color: #111111;
+        padding: 20px;
+        border-radius: 20px;
+        min-height: 100%;
+        flex: 1;
+    }
+    
+    .headerSingleDetailsRelatedProduct{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .circleEachItemDetail{
+        height: 10px;
+        width: 10px;
+        border-radius: 100%;
+        border: none;
+    }
+    
+    .headerSingleDetailsRelatedProduct h1{
+        font-size: 16px;
+        font-weight: 500;
+        color: #EDEDED;
+        text-transform: capitalize;
+    }
+    
+    .singleDetailsRelatedProduct h5{
+        font-size: 14px;
+        font-weight: 300;
+        color: #ABA6F8;
+    }
+    
+    .singleDetailsRelatedProduct p{
+        font-size: 13px;
+        font-weight: 300;
+        color: #C5C5C5;
+        line-height: 1.7;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .detailedProductRelatedComplaints{
+        display: flex;
+        align-items: stretch;
+        gap: 10px;
+    }
+    
+    
+    .singleDetailsRelatedProduct{
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        background-color: #111111;
+        padding: 20px;
+        border-radius: 20px;
+        min-height: 100%;
+        flex: 1;
+    }
+    
+    .headerSingleDetailsRelatedProduct{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .circleEachItemDetail{
+        height: 20px;
+        width: 20px;
+        border-radius: 100%;
+        border: none;
+    }
+    
+    .headerSingleDetailsRelatedProduct h1{
+        font-size: 24px;
+        font-weight: 500;
+        color: #EDEDED;
+        text-transform: capitalize;
+    }
+    
+    .singleDetailsRelatedProduct h5{
+        font-size: 19px;
+        font-weight: 300;
+        color: #ABA6F8;
+    }
+    
+    .singleDetailsRelatedProduct p{
+        font-size: 19px;
+        font-weight: 300;
+        color: #C5C5C5;
+        line-height: 1.7;
+    }
+}

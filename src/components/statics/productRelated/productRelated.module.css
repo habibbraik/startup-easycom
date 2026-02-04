@@ -1,0 +1,359 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .productRelated{
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        width: 100%;
+        height: auto;
+    }
+    
+    .productRelatedContent{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+        flex: 1;
+    }
+    
+    .productRelatedContent h1{
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 500;
+    }
+    
+    .pieChartProduct-bigScreen{
+        display: none;
+    }
+
+    .pieChartProduct{
+        margin-top: 30px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .chartTextRelatedProduct{
+        font-size: 14px;
+        font-weight: 500;
+        fill: #ffffff;
+        text-anchor: center;
+    }
+    
+    .legend{
+        margin-top: 35px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+        padding: 0 20px;
+    }
+    
+    .legendItem{
+        font-size: 11px;
+        font-weight: 500;
+        color: #C3C3C3;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .legendItem .dot{
+        height: 10px;
+        width: 10px;
+        border-radius: 50%;
+    }
+    
+    .productRelated a button{
+        width: 40%;
+        padding: 10px 15px;
+        border-radius: 100px;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 11px;
+        font-weight: 500;
+        transition: .3s ease-in-out;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .productRelated a button:hover{
+        background-color: #473ec6;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .productRelated{
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        width: 100%;
+        height: 639px;
+    }
+    
+    .productRelatedContent{
+        width: 100%;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .productRelatedContent h1{
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: 500;
+    }
+    
+    .pieChartProduct{
+        display: none;
+    }
+
+    .pieChartProduct-bigScreen{
+        margin-top: 30px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+    }
+    
+    .chartTextRelatedProduct{
+        font-size: 16px;
+        font-weight: 500;
+        fill: #ffffff;
+        text-anchor: center;
+    }
+    
+    .legend{
+        margin-top: 35px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .legendItem{
+        font-size: 20px;
+        font-weight: 500;
+        color: #C3C3C3;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .legendItem .dot{
+        height: 10px;
+        width: 10px;
+        border-radius: 50%;
+    }
+    
+    .productRelated a button{
+        width: 40%;
+        padding: 10px 15px;
+        border-radius: 100px;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 500;
+        transition: .3s ease-in-out;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .productRelated a button:hover{
+        background-color: #473ec6;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .productRelated{
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        width: 260px;
+        height: 100%;
+    }
+    
+    .productRelatedContent{
+        width: 100%;
+        flex: 1;
+    }
+    
+    .productRelatedContent h1{
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 500;
+    }
+    
+    .pieChartProduct-bigScreen{
+        display: none;
+    }
+
+    .pieChartProduct{
+        margin-top: 30px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .chartTextRelatedProduct{
+        font-size: 14px;
+        font-weight: 500;
+        fill: #ffffff;
+        text-anchor: center;
+    }
+    
+    .legend{
+        margin-top: 35px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .legendItem{
+        font-size: 11px;
+        font-weight: 500;
+        color: #C3C3C3;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .legendItem .dot{
+        height: 10px;
+        width: 10px;
+        border-radius: 50%;
+    }
+    
+    .productRelated a button{
+        width: 40%;
+        padding: 10px 15px;
+        border-radius: 100px;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 11px;
+        font-weight: 500;
+        transition: .3s ease-in-out;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .productRelated a button:hover{
+        background-color: #473ec6;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .productRelated{
+        background-color: #111111;
+        border-radius: 20px;
+        border: none;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        width: 423px;
+        height: 100%;
+    }
+    
+    .productRelatedContent{
+        width: 100%;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .productRelatedContent h1{
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: 500;
+    }
+    
+    .pieChartProduct{
+        display: none;
+    }
+
+    .pieChartProduct-bigScreen{
+        margin-top: 30px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+    }
+    
+    .chartTextRelatedProduct{
+        font-size: 16px;
+        font-weight: 500;
+        fill: #ffffff;
+        text-anchor: center;
+    }
+    
+    .legend{
+        margin-top: 35px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .legendItem{
+        font-size: 20px;
+        font-weight: 500;
+        color: #C3C3C3;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .legendItem .dot{
+        height: 10px;
+        width: 10px;
+        border-radius: 50%;
+    }
+    
+    .productRelated a button{
+        width: 40%;
+        padding: 10px 15px;
+        border-radius: 100px;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 500;
+        transition: .3s ease-in-out;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .productRelated a button:hover{
+        background-color: #473ec6;
+    }
+}

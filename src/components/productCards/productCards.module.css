@@ -1,0 +1,98 @@
+.productCards{
+    height: 336px;
+    width: 258px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow: auto;
+    padding: 10px 8px;
+    background-color: #111111;
+}
+
+.imgProductContainer{
+    height: 246px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: white;
+    border: none;
+}
+
+.imgProductContainer img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    border: none;
+}
+
+.cardDetails{
+    padding: 0 5px;
+}
+
+.cardDetails h3{
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.additionalCardDetails{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.cardDetail{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardDetail p{
+    font-size: 13px;
+    font-weight: 500;
+    color: #C3C3C3;
+}
+
+.cardDetail span{
+    padding: 5px 0;
+    width: 106px;
+    background-color: #272727;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardDetail.launch span{
+    color: #C3C3C3;
+}
+
+.cardDetail.confirmed span{
+    color: #ADF8A6;
+}
+
+.cardDetail.return span{
+    color: #E07373;
+}
+
+.productCards a button{
+    background-color: #5C54CF;
+    width: 100%;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 500;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 0;
+    cursor: pointer;
+    transition: .3s ease-in-out;
+}
+
+.productCards a button:hover{
+    background-color: #4e47b4;
+}

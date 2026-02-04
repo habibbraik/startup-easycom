@@ -1,0 +1,8 @@
+.customersOpinionPage{
+    min-height: 100vh;
+    background-color: #050505;
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}

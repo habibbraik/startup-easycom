@@ -1,0 +1,14 @@
+.orders{
+    background-color: #050505;
+    padding: 10px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.ordersCustomerPage{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

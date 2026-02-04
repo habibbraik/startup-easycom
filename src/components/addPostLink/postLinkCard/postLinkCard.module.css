@@ -1,0 +1,88 @@
+/* PostLinkCard.module.css */
+.postLinkCard {
+    height: 100%;
+    width: 260px;
+    background-color: #101010;
+    border-radius: 20px;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .headerCardPostLink p {
+    font-size: 12px;
+    font-weight: 300;
+    color: #919191;
+  }
+
+
+  .headerCardPostLink span {
+    margin-top: 8px;
+    font-size: 10px;
+    color: #c7c7c7;
+    font-weight: 200;
+  }
+
+  .middleCardPostLink {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 5px;
+    height:100%;
+  }
+
+  .middleCardPostLink img {
+    /* flex: 1; */
+    width: 100%;
+    height: 200px;
+    border-radius: 20px;
+    border: none;
+    object-fit: cover;
+    background-color: #ffffff;
+    overflow: hidden;
+  }
+
+  .secondImgsCardPostLink {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .secondImgsCardPostLink img {
+    flex: 1;
+    border-radius: 20px;
+    border: none;
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    background-color: #ffffff;
+    overflow: hidden;
+  }
+
+  .postLinkCard button {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ffffff;
+    text-transform: capitalize;
+    background-color: #534ae1;
+    transition: 0.2s ease-in-out;
+  }
+
+  .postLinkCard button:hover {
+    background-color: #4239bf;
+  }
+
+  .selected {
+    background-color: #2e2e2e;
+  }
+
+  .selected:hover {
+    background-color: #2e2e2e;
+  }

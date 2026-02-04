@@ -1,0 +1,448 @@
+/* components/teamInf.module.css */
+.teamInf {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .teamInf h1 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #ffffff;
+    text-transform: capitalize;
+  }
+
+  .contentTeamInf {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0;
+  }
+
+  .TitlesContentTeamInf {
+    display: grid;
+    grid-template-columns: 250px 1fr 280px 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    background-color: #121416;
+    padding: 10px 15px;
+    border-radius: 100px;
+  }
+
+  .TitlesContentTeamInf span {
+    font-size: 16px;
+    font-weight: 300;
+    color: #ffffff;
+    text-transform: capitalize;
+    text-align: start;
+  }
+
+  .TitlesContentFullName {
+    text-align: start;
+    padding-left: 20px;
+  }
+
+  .contentContentTeamInf {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contentMemberTeamInf {
+    display: grid;
+    grid-template-columns: 250px 1fr 280px 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    padding: 0 15px;
+  }
+
+  .contentMemberUsernameImg {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .contentMemberUsernameImg_img {
+    height: 27px;
+    width: 27px;
+    border-radius: 100%;
+    border: none;
+    overflow: hidden;
+    background-color: #ffffff;
+    object-fit: cover;
+  }
+
+  .contentContentTeamInf span {
+    font-size: 16px;
+    font-weight: 300;
+    color: #9E9E9E;
+    text-align: start;
+  }
+
+  .membersTeamActions {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 15px;
+  }
+
+  .membersTeamActions span {
+    height: 31.5px;
+    width: 31.5px;
+    border-radius: 100%;
+    border: none;
+    background-color: #121416;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .membersTeamActions span:hover {
+    background-color: #1a1c1f;
+  }
+
+  .membersTeamInfLine {
+    width: 80%;
+    border: none;
+    height: 1px;
+    background-color: #111111;
+    margin: auto;
+  }
+
+  .parentContentMemberTeamInf {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Styles for Tablets */
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .teamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .teamInf h1 {
+      font-size: 24px;
+      font-weight: 500;
+      color: #ffffff;
+      text-transform: capitalize;
+    }
+
+    .contentTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 0;
+    }
+
+    .TitlesContentTeamInf {
+      display: grid;
+      grid-template-columns: 250px 1fr 280px 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      background-color: #121416;
+      padding: 10px 15px;
+      border-radius: 100px;
+    }
+
+    .TitlesContentTeamInf span {
+      font-size: 16px;
+      font-weight: 300;
+      color: #ffffff;
+      text-transform: capitalize;
+      text-align: start;
+    }
+
+    .TitlesContentFullName {
+      text-align: start;
+      padding-left: 20px;
+    }
+
+    .contentContentTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contentMemberTeamInf {
+      display: grid;
+      grid-template-columns: 250px 1fr 280px 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      padding: 0 15px;
+    }
+
+    .contentMemberUsernameImg {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .contentContentTeamInf span {
+      font-size: 16px;
+      font-weight: 300;
+      color: #9E9E9E;
+      text-align: start;
+    }
+
+    .membersTeamActions {
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      gap: 15px;
+    }
+
+    .membersTeamActions span {
+      height: 31.5px;
+      width: 31.5px;
+      border-radius: 100%;
+      border: none;
+      background-color: #121416;
+      transition: 0.2s ease-in-out;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .membersTeamActions span:hover {
+      background-color: #1a1c1f;
+    }
+
+    .membersTeamInfLine {
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #111111;
+      margin: auto;
+    }
+
+    .parentContentMemberTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+  }
+
+  /* Styles for Laptops */
+  @media (min-width: 1025px) and (max-width: 1440px) {
+    .teamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .teamInf h1 {
+      font-size: 24px;
+      font-weight: 500;
+      color: #ffffff;
+      text-transform: capitalize;
+    }
+
+    .contentTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 0;
+    }
+
+    .TitlesContentTeamInf {
+      display: grid;
+      grid-template-columns: 250px 1fr 280px 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      background-color: #121416;
+      padding: 10px 15px;
+      border-radius: 100px;
+    }
+
+    .TitlesContentTeamInf span {
+      font-size: 16px;
+      font-weight: 300;
+      color: #ffffff;
+      text-transform: capitalize;
+      text-align: start;
+    }
+
+    .TitlesContentFullName {
+      text-align: start;
+      padding-left: 20px;
+    }
+
+    .contentContentTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contentMemberTeamInf {
+      display: grid;
+      grid-template-columns: 250px 1fr 280px 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      padding: 0 15px;
+    }
+
+    .contentMemberUsernameImg {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .contentContentTeamInf span {
+      font-size: 16px;
+      font-weight: 300;
+      color: #9E9E9E;
+      text-align: start;
+    }
+
+    .membersTeamActions {
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      gap: 15px;
+    }
+
+    .membersTeamActions span {
+      height: 31.5px;
+      width: 31.5px;
+      border-radius: 100%;
+      border: none;
+      background-color: #121416;
+      transition: 0.2s ease-in-out;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .membersTeamActions span:hover {
+      background-color: #1a1c1f;
+    }
+
+    .membersTeamInfLine {
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #111111;
+      margin: auto;
+    }
+
+    .parentContentMemberTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+  }
+
+  /* Styles for Large Screens */
+  @media (min-width: 1441px) {
+    .teamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .teamInf h1 {
+      font-size: 40px;
+      font-weight: 500;
+      color: #ffffff;
+      text-transform: capitalize;
+    }
+
+    .contentTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 0;
+    }
+
+    .TitlesContentTeamInf {
+      display: grid;
+      grid-template-columns: 250px 1fr 280px 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      background-color: #121416;
+      padding: 10px 15px;
+      border-radius: 100px;
+    }
+
+    .TitlesContentTeamInf span {
+      font-size: 22px;
+      font-weight: 300;
+      color: #ffffff;
+      text-transform: capitalize;
+      text-align: start;
+    }
+
+    .TitlesContentFullName {
+      text-align: start;
+      padding-left: 20px;
+    }
+
+    .contentContentTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contentMemberTeamInf {
+      display: grid;
+      grid-template-columns: 250px 1fr 280px 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      padding: 0 15px;
+    }
+
+    .contentMemberUsernameImg {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .contentContentTeamInf span {
+      font-size: 20px;
+      font-weight: 300;
+      color: #9E9E9E;
+      text-align: start;
+    }
+
+    .membersTeamActions {
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      gap: 15px;
+    }
+
+    .membersTeamActions span {
+      height: 42px;
+      width: 42px;
+      border-radius: 100%;
+      border: none;
+      background-color: #121416;
+      transition: 0.2s ease-in-out;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .membersTeamActions span:hover {
+      background-color: #1a1c1f;
+    }
+
+    .membersTeamInfLine {
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #111111;
+      margin: auto;
+    }
+
+    .parentContentMemberTeamInf {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+  }

@@ -1,0 +1,210 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .customerRating{
+      background-color: #111111;
+      border-radius: 20px;
+      border: none;
+      padding: 15px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      /* width: 260px; */
+      height: 100%;
+      flex: 1;
+      overflow-y: auto;
+    }
+
+    .customerRating h1{
+      font-size: 14px;
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    .customersContent{
+      flex: 1;
+    }
+
+    .customersNormalScreen{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .customersBigScreen{
+      display: none;
+    }
+
+    .customerRating a button{
+      width: 40%;
+      padding: 10px 20px;
+      border-radius: 100px;
+      border: none;
+      background-color: #534AE1;
+      font-size: 11px;
+      font-weight: 500;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+  }
+
+  /* Styles for Tablets */
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .customerRating{
+      background-color: #111111;
+      border-radius: 20px;
+      border: none;
+      padding: 15px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      width: 100%;
+      height: 100%;
+      overflow-y: auto;
+    }
+
+    .customerRating h1{
+      font-size: 20px;
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    .customersContent{
+      flex: 1;
+    }
+
+    .customersBigScreen{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .customersNormalScreen{
+      display: none;
+    }
+
+    .customerRating a button{
+      width: 40%;
+      padding: 10px 20px;
+      border-radius: 100px;
+      border: none;
+      background-color: #534AE1;
+      font-size: 16px;
+      font-weight: 500;
+      color: #ffffff;
+      transition: .2s ease-in-out;
+      cursor: pointer;
+    }
+
+    .customerRating a button:hover{
+      background-color: #453cc5;
+    }
+  }
+
+  /* Styles for Laptops */
+  @media (min-width: 1025px) and (max-width: 1440px) {
+    .customerRating{
+      background-color: #111111;
+      border-radius: 20px;
+      border: none;
+      padding: 15px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 260px;
+      height: 100%;
+      /* flex: 1; */
+      overflow-y: auto;
+    }
+
+    .customerRating h1{
+      font-size: 14px;
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    .customersContent{
+      flex: 1;
+    }
+
+    .customersNormalScreen{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .customersBigScreen{
+      display: none;
+    }
+
+    .customerRating a button{
+      width: 40%;
+      padding: 10px 20px;
+      border-radius: 100px;
+      border: none;
+      background-color: #534AE1;
+      font-size: 11px;
+      font-weight: 500;
+      color: #ffffff;
+      transition: .2s ease-in-out;
+      cursor: pointer;
+    }
+
+    .customerRating a button:hover{
+      background-color: #453cc5;
+    }
+  }
+
+  /* Styles for Large Screens */
+  @media (min-width: 1441px) {
+    .customerRating{
+      background-color: #111111;
+      border-radius: 20px;
+      border: none;
+      padding: 15px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      width: 423px;
+      height: 100%;
+      overflow-y: auto;
+    }
+
+    .customerRating h1{
+      font-size: 20px;
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    .customersContent{
+      flex: 1;
+    }
+
+    .customersBigScreen{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .customersNormalScreen{
+      display: none;
+    }
+
+
+    .customerRating a button{
+      width: 40%;
+      padding: 10px 20px;
+      border-radius: 100px;
+      border: none;
+      background-color: #534AE1;
+      font-size: 16px;
+      font-weight: 500;
+      color: #ffffff;
+      transition: .2s ease-in-out;
+      cursor: pointer;
+    }
+
+    .customerRating a button:hover{
+      background-color: #453cc5;
+    }
+  }

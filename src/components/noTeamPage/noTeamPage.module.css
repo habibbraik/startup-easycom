@@ -1,0 +1,276 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .noTeamPage{
+        height: calc(100vh - 100px);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .noTeamPageContent{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .noTeamContentHeader{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .noTeamContentHeader h1{
+        font-size: 32px;
+        color: #ffffff;
+        font-weight: 500;
+        text-transform: capitalize;
+    }
+
+    .noTeamContentHeader img{
+        height: 22px;
+        width: 24px;
+    }
+
+    .noTeamPageContent p{
+        text-align: center;
+        font-size: 14px;
+        font-weight: 300;
+        letter-spacing: 1.3;
+        color: #9E9E9E;
+        max-width: 90%;
+        margin: auto;
+    }
+
+    .noTeamPageContent a{
+        text-decoration: none;
+        width: fit-content;
+        margin: auto;
+    }
+
+    .noTeamPageContent a button{
+        width: 196px;
+        height: 44px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+    }
+
+    .noTeamPageContent button:hover{
+        background-color: #473ec7;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .noTeamPage{
+        height: calc(100vh - 100px);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .noTeamPageContent{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .noTeamContentHeader{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .noTeamContentHeader h1{
+        font-size: 48px;
+        color: #ffffff;
+        font-weight: 500;
+        text-transform: capitalize;
+    }
+
+    .noTeamContentHeader img{
+        height: 30px;
+        width: 32px;
+    }
+
+    .noTeamPageContent p{
+        text-align: center;
+        font-size: 20px;
+        font-weight: 300;
+        letter-spacing: 1.3;
+        color: #9E9E9E;
+        max-width: 70%;
+        margin: auto;
+    }
+
+    .noTeamPageContent a{
+        text-decoration: none;
+        width: fit-content;
+        margin: auto;
+    }
+
+    .noTeamPageContent a button{
+        width: 258px;
+        height: 67px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 24px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+    }
+
+    .noTeamPageContent button:hover{
+        background-color: #473ec7;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .noTeamPage{
+        height: calc(100vh - 100px);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .noTeamPageContent{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .noTeamContentHeader{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .noTeamContentHeader h1{
+        font-size: 32px;
+        color: #ffffff;
+        font-weight: 500;
+        text-transform: capitalize;
+    }
+
+    .noTeamContentHeader img{
+        height: 22px;
+        width: 24px;
+    }
+
+    .noTeamPageContent p{
+        text-align: center;
+        font-size: 14px;
+        font-weight: 300;
+        letter-spacing: 1.3;
+        color: #9E9E9E;
+        max-width: 70%;
+        margin: auto;
+    }
+
+    .noTeamPageContent a{
+        text-decoration: none;
+        width: fit-content;
+        margin: auto;
+    }
+
+    .noTeamPageContent a button{
+        width: 198px;
+        height: 44px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+    }
+
+    .noTeamPageContent button:hover{
+        background-color: #473ec7;
+    }
+
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .noTeamPage{
+        height: calc(100vh - 100px);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .noTeamPageContent{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .noTeamContentHeader{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .noTeamContentHeader h1{
+        font-size: 48px;
+        color: #ffffff;
+        font-weight: 500;
+        text-transform: capitalize;
+    }
+
+    .noTeamContentHeader img{
+        height: 30px;
+        width: 32px;
+    }
+
+    .noTeamPageContent p{
+        text-align: center;
+        font-size: 20px;
+        font-weight: 300;
+        letter-spacing: 1.3;
+        color: #9E9E9E;
+        max-width: 70%;
+        margin: auto;
+    }
+
+    .noTeamPageContent a{
+        text-decoration: none;
+        width: fit-content;
+        margin: auto;
+    }
+
+    .noTeamPageContent a button{
+        width: 258px;
+        height: 67px;
+        border-radius: 100px;
+        border: none;
+        background-color: #534AE1;
+        color: #ffffff;
+        font-size: 24px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+    }
+
+    .noTeamPageContent button:hover{
+        background-color: #473ec7;
+    }
+}

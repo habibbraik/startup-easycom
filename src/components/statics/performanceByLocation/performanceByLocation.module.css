@@ -1,0 +1,323 @@
+/* Styles for Mobile */
+@media (max-width: 768px) {
+    .performanceByLocation {
+        background: #111111;
+        padding: 10px;
+        border-radius: 20px;
+        width: 100%;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .performanceByLocation .title {
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 12px;
+        color: #ffffff;
+    }
+    
+    .performanceList {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .performanceItem {
+        display: flex;
+        align-items: center;
+    }
+    
+    .location {
+        width: 60px;
+        font-size: 11px;
+        font-weight: 300;
+        color: #ADADAD;
+    }
+    
+    .progressBar {
+        width: 88px;
+        height: 10px;
+        background: #333;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+        margin: 0 8px;
+    }
+    
+    .progress {
+        height: 100%;
+        border-radius: 10px;
+        transition: width 0.5s ease-in-out;
+    }
+    
+    .percentage {
+        font-size: 11px;
+        color: #ADADAD;
+        font-weight: 300;
+        text-align: center;
+    }
+    
+    .performanceByLocation a .seeMore {
+        background: #534AE1;
+        color: #ffffff;
+        border: none;
+        padding: 6px 10px;
+        font-size: 11px;
+        border-radius: 100px;
+        margin-top: 12px;
+        cursor: pointer;
+        width: 50%;
+        text-align: center;
+        transition: .3s ease-in-out;
+    }
+    
+    .performanceByLocation a .seeMore:hover{
+        background-color: #4a41ca;
+    }
+}
+
+/* Styles for Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .performanceByLocation {
+        background: #111111;
+        padding: 10px;
+        border-radius: 20px;
+        width: 100%;
+        height: 267px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .performanceByLocation .title {
+        font-size: 20px;
+        font-weight: 500;
+        margin-bottom: 12px;
+        color: #ffffff;
+    }
+    
+    .performanceList {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .performanceItem {
+        display: flex;
+        align-items: center;
+    }
+    
+    .performanceItem .location{
+        width: 90px;
+        font-size: 16px;
+        font-weight: 300;
+        color: #ADADAD;
+    }
+    
+    .progressBar {
+        width: 187px;
+        height: 14px;
+        background: #333;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+        margin: 0 8px;
+    }
+    
+    .progress {
+        height: 100%;
+        border-radius: 10px;
+        transition: width 0.5s ease-in-out;
+    }
+    
+    .performanceItem .percentage {
+        font-size: 16px;
+        color: #ADADAD;
+        font-weight: 300;
+        text-align: center;
+    }
+    
+    .performanceByLocation a .seeMore {
+        background: #534AE1;
+        color: #ffffff;
+        border: none;
+        padding: 6px 10px;
+        font-size: 16px;
+        border-radius: 100px;
+        margin-top: 12px;
+        cursor: pointer;
+        width: 40%;
+        text-align: center;
+        transition: .3s ease-in-out;
+    }
+    
+    .performanceByLocation a .seeMore:hover{
+        background-color: #4a41ca;
+    }
+}
+
+/* Styles for Laptops */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    .performanceByLocation {
+        background: #111111;
+        padding: 10px;
+        border-radius: 20px;
+        width: 211px;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .performanceByLocation .title {
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 12px;
+        color: #ffffff;
+    }
+    
+    .performanceList {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .performanceItem {
+        display: flex;
+        align-items: center;
+    }
+    
+    .location {
+        width: 60px;
+        font-size: 11px;
+        font-weight: 300;
+        color: #ADADAD;
+    }
+    
+    .progressBar {
+        width: 88px;
+        height: 10px;
+        background: #333;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+        margin: 0 8px;
+    }
+    
+    .progress {
+        height: 100%;
+        border-radius: 10px;
+        transition: width 0.5s ease-in-out;
+    }
+    
+    .percentage {
+        font-size: 11px;
+        color: #ADADAD;
+        font-weight: 300;
+        text-align: center;
+    }
+    
+    .performanceByLocation a .seeMore {
+        background: #534AE1;
+        color: #ffffff;
+        border: none;
+        padding: 6px 10px;
+        font-size: 11px;
+        border-radius: 100px;
+        margin-top: 12px;
+        cursor: pointer;
+        width: 50%;
+        text-align: center;
+        transition: .3s ease-in-out;
+    }
+    
+    .performanceByLocation a .seeMore:hover{
+        background-color: #4a41ca;
+    }
+}
+
+/* Styles for Large Screens */
+@media (min-width: 1441px) {
+    .performanceByLocation {
+        background: #111111;
+        padding: 10px;
+        border-radius: 20px;
+        width: 336px;
+        height: 267px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .performanceByLocation .title {
+        font-size: 20px;
+        font-weight: 500;
+        margin-bottom: 12px;
+        color: #ffffff;
+    }
+    
+    .performanceList {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .performanceItem {
+        display: flex;
+        align-items: center;
+    }
+    
+    .performanceItem .location{
+        width: 90px;
+        font-size: 16px;
+        font-weight: 300;
+        color: #ADADAD;
+    }
+    
+    .progressBar {
+        width: 147px;
+        height: 14px;
+        background: #333;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+        margin: 0 8px;
+    }
+    
+    .progress {
+        height: 100%;
+        border-radius: 10px;
+        transition: width 0.5s ease-in-out;
+    }
+    
+    .performanceItem .percentage {
+        font-size: 16px;
+        color: #ADADAD;
+        font-weight: 300;
+        text-align: center;
+    }
+    
+    .performanceByLocation a .seeMore {
+        background: #534AE1;
+        color: #ffffff;
+        border: none;
+        padding: 6px 10px;
+        font-size: 16px;
+        border-radius: 100px;
+        margin-top: 12px;
+        cursor: pointer;
+        width: 50%;
+        text-align: center;
+        transition: .3s ease-in-out;
+    }
+    
+    .performanceByLocation a .seeMore:hover{
+        background-color: #4a41ca;
+    }
+}
